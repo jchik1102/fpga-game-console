@@ -1,0 +1,17 @@
+START 2026-12-21T23:57:19.3757161-07:00 commit c189543b175f7210c35ac5a36ac945f6e8e6309f
+=== STEP_PASS pytest 10s
+=== STEP_PASS persistent_console 13s
+=== STEP_PASS vectors 1s
+=== STEP_PASS cmodel 2s
+=== STEP_PASS board_plan 1s
+=== STEP_PASS board_tcl 0s
+=== STEP_PASS sim_n4 139s
+=== STEP_PASS sim_n8 190s
+=== STEP_PASS mutation_pe 65s
+=== STEP_PASS mutation_round 57s
+=== STEP_PASS mutation_bank_n8 58s
+=== STEP_PASS replay_n4 26s
+=== STEP_PASS hex_n8 10s
+=== STEP_PASS hex_n4_defect 9s
+END 2026-12-22T00:07:01.6824223-07:00 FAILED_STEPS=[]
+REGRESSION_PASS

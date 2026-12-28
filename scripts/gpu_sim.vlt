@@ -1,0 +1,4 @@
+// Gives the GPU testbench access to the depth memory and the busy flag.
+`verilator_config
+public_flat_rd -module "gpu_store" -var "data"
+public_flat_rd -module "tensor_port" -var "drawing"

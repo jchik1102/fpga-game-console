@@ -1,0 +1,59 @@
+Pass Through NonSizing Optimizer
+SDRAM_TEST_PASS
+SDRAM_TEST_PASS
+SDRAM_TEST_PASS
+Pass Through NonSizing Optimizer
+SDRAM_TEST_PASS
+Pass Through NonSizing Optimizer
+SDRAM_TESTER_TEST_PASS
+SDRAM_UNIT_PASS
+MUTANTS: 23 SDRAM controller copies in /mnt/c/projects/fpga-game-console/build/rs/tensor/sdram/build/sdram_mutants
+DETECTED bank_row_bits_swapped: Error: SDRAM_MODEL 204989000: READ/WRITE to idle or precharging bank 1
+DETECTED burst_first_read_precharges: Error: SDRAM_MODEL 217069000: READ/WRITE to idle or precharging bank 0
+DETECTED burst_last_flag_on_every_beat: Error: SDRAM_TB 217410000: last flag 1 on beat 0 of 4
+DETECTED burst_repeats_a_beat: Error: SDRAM_TB 231610000: read 0000000090007ff0 lane 0: 15 expected 07
+DETECTED burst_row_left_open: Error: SDRAM_MODEL 217249000: ACTIVATE to active bank 0
+DETECTED column_from_wrong_address_bits: Error: SDRAM_TB 200770000: write 0000000090000100 lane 0 not at its documented bank/row/column
+DETECTED cpu_reset_does_not_drop_response: Error: SDRAM_TB 207170000: response before acceptance
+DETECTED cpu_reset_loses_accepted_store: Error: SDRAM_TB 337630000: nonzero data on an error or write response
+DETECTED illegal_burst_accepted: Error: SDRAM_TB 222630000: error flag 0 for 0000000091709fe0
+DETECTED misaligned_request_accepted: Error: SDRAM_TB 227810000: error flag 0 for 0000000090002003
+DETECTED mode_register_cas_latency_3: Error: SDRAM_TB 202230000: read 0000000090000100 lane 0: xx expected 10
+DETECTED power_up_wait_skipped: Error: SDRAM_MODEL 349000: command other than NOP/INHIBIT during the power-up wait
+DETECTED read_captured_one_cycle_early: Error: SDRAM_TB 202210000: read 0000000090000100 lane 0: xx expected 10
+DETECTED read_captured_one_cycle_late: Error: SDRAM_TB 202250000: read 0000000090000100 lane 0: 12 expected 10
+DETECTED read_column_from_wrong_address_bits: Error: SDRAM_TB 202230000: read 0000000090000100 lane 0: da expected 10
+DETECTED read_response_repeated: Error: SDRAM_TB 202250000: response with no outstanding request
+DETECTED refresh_never_requested: Error: SDRAM_MODEL 208389000: no REFRESH for 7820.0 ns (limit 7812.5 ns)
+DETECTED refresh_trc_too_short: Error: SDRAM_MODEL 214689000: REFRESH to ACTIVATE tRC violated
+DETECTED too_few_init_refreshes: Error: SDRAM_MODEL 200269000: LOAD MODE before PRECHARGE ALL and the initial refreshes
+DETECTED unselected_read_lanes_not_zeroed: Error: SDRAM_TB 204090000: unselected lane 4 not zero
+DETECTED write_dqm_inverted: Error: SDRAM_TB 201130000: write 0000000090000100 lane 2 not at its documented bank/row/column
+DETECTED write_recovery_tdal_too_short: Error: SDRAM_MODEL 228669000: REFRESH before tRP/tDAL (bank 0)
+DETECTED write_repeated_after_completion: Error: SDRAM_TB 200890000: response before acceptance
+SDRAM_MUTANTS_PASS: unit bench detected 23 injected SDRAM controller defects
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=933180 interrupts=405
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=952588 interrupts=412
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=1188734 interrupts=1390
+SOC_S7_TEST_PASS cycles=31927 interrupts=29
+SOC_S7_TEST_PASS cycles=32088 interrupts=29
+SOC_S7_TEST_PASS cycles=34717 interrupts=30
+SOC_S7_TEST_PASS cycles=31312 interrupts=33
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=35114 interrupts=29
+SOC_S7_TEST_PASS cycles=32002 interrupts=26
+SOC_S7_TEST_PASS cycles=45445 interrupts=30
+PASS S8 SoC s8_demo: 259683 records, accelerator 6470 accesses (0 errors, 2665 loads checked), 296 starts, 296 completions, 148 external / 405 interrupts, 0 handled traps, 0 resets
+PASS S8 SoC s8_demo_seq: 269859 records, accelerator 8195 accesses (0 errors, 4390 loads checked), 296 starts, 296 completions, 148 external / 412 interrupts, 0 handled traps, 0 resets
+PASS S8 SoC s8_demo_n2: 406230 records, accelerator 17702 accesses (0 errors, 6265 loads checked), 2088 starts, 2088 completions, 1044 external / 1390 interrupts, 0 handled traps, 0 resets
+PASS S8 SoC s8_random_3: 7078 records, accelerator 290 accesses (25 errors, 89 loads checked), 40 starts, 40 completions, 9 external / 29 interrupts, 25 handled traps, 0 resets
+PASS S8 SoC s8_random_11: 7060 records, accelerator 291 accesses (31 errors, 79 loads checked), 26 starts, 26 completions, 12 external / 29 interrupts, 31 handled traps, 0 resets
+PASS S8 SoC s8_random_29: 7839 records, accelerator 321 accesses (115 errors, 59 loads checked), 51 starts, 51 completions, 18 external / 30 interrupts, 115 handled traps, 0 resets
+PASS S8 SoC s8_random_47: 7055 records, accelerator 288 accesses (16 errors, 80 loads checked), 34 starts, 34 completions, 18 external / 33 interrupts, 16 handled traps, 0 resets
+PASS S8 SoC s8_random_83: 7853 records, accelerator 296 accesses (124 errors, 62 loads checked), 34 starts, 34 completions, 13 external / 29 interrupts, 124 handled traps, 0 resets
+PASS S8 SoC s8_random_3_seq: 7114 records, accelerator 298 accesses (31 errors, 100 loads checked), 36 starts, 36 completions, 6 external / 26 interrupts, 31 handled traps, 0 resets
+PASS S8 SoC s8_random_11_reset: 12247 records, accelerator 334 accesses (32 errors, 99 loads checked), 28 starts, 27 completions, 12 external / 30 interrupts, 32 handled traps, 1 resets
+GROUP_PASS: sdram

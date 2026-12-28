@@ -1,0 +1,68 @@
+Pass Through NonSizing Optimizer
+CACHE_TEST_PASS
+CACHE_TEST_PASS
+CACHE_TEST_PASS
+Pass Through NonSizing Optimizer
+CACHE_TEST_PASS
+CACHE_UNIT_PASS
+MUTANTS: 17 cache copies in /mnt/c/projects/fpga-game-console/build/rs/tensor/accel/build/cache_mutants
+DETECTED disable_keeps_lines: Error: CACHE_TB 228410000: miss response without a line fill
+DETECTED fill_beats_written_to_one_word: Error: CACHE_TB 12010000: read 0000000092001cd8 mask 03: 000000000000xxxx expected 0000000000004f3a
+DETECTED fill_burst_too_short: Error: CACHE_TB 590000: malformed line fill
+DETECTED fill_error_validates_line: Error: CACHE_TB 25150000: miss response without a line fill
+DETECTED fill_returns_wrong_beat: Error: CACHE_TB 850000: read 00000000900027b8 mask ff: a4b98e8390657a4f expected fcf1c6dba8bdb287
+DETECTED hit_ignores_region: Error: CACHE_TB 198130000: read 0000000090000168 mask dc: 8a9f00b8ab9e0000 expected dfd200b8ab9e0000
+DETECTED hit_ignores_tag: Error: CACHE_TB 4890000: miss response without a line fill
+DETECTED hit_returns_unselected_lanes: Error: CACHE_TB 6590000: read 00000000900027b8 mask 0f: fcf1c6dba8bdb287 expected 00000000a8bdb287
+DETECTED invalidate_ignored: Error: CACHE_TB 179030000: miss response without a line fill
+DETECTED killed_fill_validates_line: Error: CACHE_TB 287090000: miss response without a line fill
+DETECTED miss_keeps_old_line_valid: Error: CACHE_TB 17430000: miss response without a line fill
+DETECTED reset_keeps_lines: Error: CACHE_TB 56030000: miss response without a line fill
+DETECTED store_accepted_before_memory: Error: CACHE_TB 4270000: response not produced in time
+DETECTED tag_from_wrong_bits: Error: CACHE_TB 9070000: miss response without a line fill
+DETECTED write_error_updates_line: Error: CACHE_TB 389550000: read 0000000092001cc8 mask ff: 6caaeb290835aa0e expected e8519b65bc97899b
+DETECTED write_hit_not_updated: Error: CACHE_TB 21230000: read 0000000092001cd8 mask ff: 818c7b6655404f3a expected 818c7b6655406f3a
+DETECTED write_miss_allocates_data: Error: CACHE_TB 50550000: read 00000000900002d0 mask f0: c81b0c0f00000000 expected 261b0c0100000000
+CACHE_MUTANTS_PASS: unit bench detected 17 injected cache defects
+Pass Through NonSizing Optimizer
+ACCEL_TEST_PASS
+ACCEL_TEST_PASS
+ACCEL_TEST_PASS
+Pass Through NonSizing Optimizer
+ACCEL_TEST_PASS
+Pass Through NonSizing Optimizer
+ACCEL_TEST_PASS
+Pass Through NonSizing Optimizer
+ACCEL_TEST_PASS
+PASS accelerator transcript build/xsim_accel/accel_n4_p1_seed1.csv: {'requests': 20000, 'checked_reads': 4664, 'undefined_reads': 2582, 'errors': 2091, 'irq_changes': 6617, 'resets': 177, 'n': 4, 'parallel': True, 'starts': 3695, 'completions': 3622}
+PASS accelerator transcript build/xsim_accel/accel_n4_p1_seed2.csv: {'requests': 20000, 'checked_reads': 4994, 'undefined_reads': 2290, 'errors': 2077, 'irq_changes': 6430, 'resets': 176, 'n': 4, 'parallel': True, 'starts': 3629, 'completions': 3558}
+PASS accelerator transcript build/xsim_accel/accel_n4_p1_seed3.csv: {'requests': 20000, 'checked_reads': 5055, 'undefined_reads': 2347, 'errors': 2072, 'irq_changes': 6689, 'resets': 168, 'n': 4, 'parallel': True, 'starts': 3717, 'completions': 3644}
+PASS accelerator transcript build/xsim_accel/accel_n2_p1_seed1.csv: {'requests': 20000, 'checked_reads': 6200, 'undefined_reads': 660, 'errors': 1427, 'irq_changes': 7838, 'resets': 119, 'n': 2, 'parallel': True, 'starts': 4274, 'completions': 4235}
+PASS accelerator transcript build/xsim_accel/accel_n4_p0_seed1.csv: {'requests': 20000, 'checked_reads': 4486, 'undefined_reads': 4027, 'errors': 5406, 'irq_changes': 932, 'resets': 453, 'n': 4, 'parallel': False, 'starts': 818, 'completions': 600}
+PASS accelerator transcript build/xsim_accel/accel_n2_p0_seed1.csv: {'requests': 20000, 'checked_reads': 5398, 'undefined_reads': 2264, 'errors': 2968, 'irq_changes': 5082, 'resets': 270, 'n': 2, 'parallel': False, 'starts': 2949, 'completions': 2831}
+ACCEL_UNIT_PASS
+MUTANTS: 22 accelerator copies in /mnt/c/projects/fpga-game-console/build/rs/tensor/accel/build/accel_mutants
+DETECTED a_row_bytes_reversed (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 ffff447f, expected 0000bb07
+DETECTED b_transposed (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 ffffe582, expected 0000bb07
+DETECTED byte_access_allowed (unit bench model): Error: ACCEL_TB 3170000 cycle 159: error flag 0, expected 1 (addr 0000000010010100 mask 80 write 1)
+DETECTED c_always_added (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 8c644d91, expected 0000bb07
+DETECTED c_never_added (unit bench model): Error: ACCEL_TB 9570000 cycle 479: read data half 0 ffffd8e7, expected 6396effb
+DETECTED cycles_not_cleared (unit bench model): Error: ACCEL_TB 3610000 cycle 181: read data half 0 00000014, expected 00000004
+DETECTED d_writable (unit bench model): Error: ACCEL_TB 6590000 cycle 330: error flag 0, expected 1 (addr 0000000010010420 mask f0 write 1)
+DETECTED done_clear_beats_completion (unit bench model): Error: ACCEL_TB 2370000 cycle 119: irq 0, model DONE 1 IE 1
+DETECTED done_cleared_by_wrong_bit (unit bench model): Error: ACCEL_TB 2990000 cycle 150: irq 1, model DONE 0 IE 1
+DETECTED high_word_uses_low_index (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 xxxxxxxx, expected 0000bb07
+DETECTED irq_ignores_enable (unit bench model): Error: ACCEL_TB 2130000 cycle 107: irq 1, model DONE 1 IE 0
+DETECTED one_step_short (unit bench model): Error: ACCEL_TB 2250000 cycle 113: irq 1, model DONE 0 IE 1
+DETECTED product_zero_extended (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 0001bb07, expected 0000bb07
+DETECTED reset_keeps_busy (unit bench model): Error: ACCEL_TB 2110000 cycle 106: read data half 0 0000000X, expected 00000001
+DETECTED row_bound_ignored (unit bench model): Error: ACCEL_TB 10290000 cycle 515: error flag 0, expected 1 (addr 0000000010010158 mask 0f write 1)
+DETECTED seq_one_step_short (unit bench model): Error: ACCEL_TB 8790000 cycle 440: irq 1, model DONE 0 IE 1
+DETECTED seq_unsigned_product (unit bench model): Error: ACCEL_TB 95750000 cycle 4788: read data half 1 00005802, expected ffffef02
+DETECTED seq_wrong_loop_order (unit bench model): Error: ACCEL_TB 2430000 cycle 122: read data half 0 00000010, expected 00000012
+DETECTED start_ignored_not_flagged (unit bench model): Error: ACCEL_TB 7970000 cycle 399: read data half 0 00000002, expected 00000006
+DETECTED start_while_busy_restarts (unit bench model): Error: ACCEL_TB 7490000 cycle 375: irq 0, model DONE 1 IE 1
+DETECTED unsigned_product (unit bench model): Error: ACCEL_TB 7610000 cycle 381: read data half 1 0000bc07, expected 0000bb07
+DETECTED write_while_busy_allowed (unit bench model): Error: ACCEL_TB 2510000 cycle 126: error flag 0, expected 1 (addr 0000000010010310 mask f0 write 1)
+ACCEL_MUTANTS_PASS: checks detected 22 injected accelerator defects
+GROUP_PASS: accel

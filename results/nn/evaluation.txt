@@ -1,0 +1,5 @@
+2000 games each on the same seeds, simulated on the PC. Apples eaten; the board is full at 213.
+simple rules: mean 26.8 (standard error 0.2), median 26, 10th to 90th percentile 14 to 39, best 63; died 100.0%, starved 0.0%, full board 0.0%
+network, INT8: mean 39.1 (standard error 0.2), median 40, 10th to 90th percentile 25 to 52, best 69; died 100.0%, starved 0.0%, full board 0.0%
+teacher: mean 207.4 (standard error 0.4), median 211, 10th to 90th percentile 207 to 213, best 213; died 4.5%, starved 71.0%, full board 24.5%
+the network ate more than the simple player in 79.7% of the games

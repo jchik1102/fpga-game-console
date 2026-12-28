@@ -1,0 +1,32 @@
+seed 1: 300 scenes (150 maze views), 6563 triangles, 3594236 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 460/87 221/328 116/390 182/341 405/122 415/79 428/106 0/552 392/99, 782 at a limit
+  9841 packets with 101327 tiles equal to the kernel's, 178 times nothing to send; full queue met 407835 times; packed at once 138 times; 38136726 cycles
+GPU_SIM_PASS
+seed 2: 300 scenes (150 maze views), 6717 triangles, 3382458 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 422/102 203/275 87/357 176/349 360/108 404/94 389/125 0/496 393/93, 726 at a limit
+  9091 packets with 96626 tiles equal to the kernel's, 188 times nothing to send; full queue met 496653 times; packed at once 131 times; 36480096 cycles
+GPU_SIM_PASS
+seed 3: 300 scenes (150 maze views), 6398 triangles, 3328801 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 381/94 198/270 100/357 178/298 343/124 384/99 387/109 0/437 373/110, 716 at a limit
+  9437 packets with 98234 tiles equal to the kernel's, 188 times nothing to send; full queue met 537297 times; packed at once 153 times; 36704196 cycles
+GPU_SIM_PASS
+seed 4: 300 scenes (150 maze views), 6470 triangles, 3487490 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 408/95 207/300 85/416 162/362 343/126 383/100 371/112 0/491 382/121, 796 at a limit
+  9168 packets with 98680 tiles equal to the kernel's, 188 times nothing to send; full queue met 453607 times; packed at once 150 times; 36499357 cycles
+GPU_SIM_PASS
+seed 5: 300 scenes (150 maze views), 6920 triangles, 3522485 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 433/98 216/285 97/422 189/340 374/127 404/113 394/114 0/530 429/109, 775 at a limit
+  9328 packets with 97875 tiles equal to the kernel's, 207 times nothing to send; full queue met 586127 times; packed at once 158 times; 38185380 cycles
+GPU_SIM_PASS
+seed 6: 300 scenes (150 maze views), 6556 triangles, 3473810 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 396/86 227/289 98/428 173/336 407/122 413/93 388/105 0/477 391/101, 769 at a limit
+  9537 packets with 99625 tiles equal to the kernel's, 169 times nothing to send; full queue met 445228 times; packed at once 152 times; 37505255 cycles
+GPU_SIM_PASS
+seed 7: 300 scenes (150 maze views), 7211 triangles, 3664178 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 411/119 240/291 129/385 192/369 377/138 415/108 439/119 0/541 379/131, 838 at a limit
+  9519 packets with 100090 tiles equal to the kernel's, 186 times nothing to send; full queue met 512470 times; packed at once 157 times; 37935114 cycles
+GPU_SIM_PASS
+seed 8: 300 scenes (150 maze views), 6539 triangles, 3412403 pixels drawn by random ones; every pixel and depth equal
+  drawn/empty by kind: 432/93 201/271 127/383 175/313 408/122 436/81 387/117 0/512 415/110, 778 at a limit
+  9261 packets with 96779 tiles equal to the kernel's, 173 times nothing to send; full queue met 563033 times; packed at once 140 times; 37276111 cycles
+GPU_SIM_PASS

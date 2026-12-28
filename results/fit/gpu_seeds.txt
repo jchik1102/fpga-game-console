@@ -1,0 +1,22 @@
+Fitter seeds tried for the console with the GPU, MAX 10 10M50DAF484C7G, 50 MHz. Slack is the worst of all corners.
+Seed 1 is the image in console.txt. Seeds 2 and 4 are trial builds with the same RTL (apart from a simulation-only assertion) and an earlier kernel.
+
+seed 1: setup +0.358 ns, hold +0.149 ns
+seed 2: setup -0.309 ns, hold +0.141 ns
+seed 4: setup -0.126 ns, hold +0.141 ns
+
+Worst setup path between each pair of registers, seed 2, slow model, 400 worst paths searched:
+  -0.309 core_pipeline:core|mem_rec.rd -> core_pipeline:core|branch_predictor:predictor|tag
+  0.307 core_pipeline:core|mem_rec.rd -> core_pipeline:core|branch_predictor:predictor|target
+  0.385 core_pipeline:core|mem_rec.rd -> core_pipeline:core|branch_predictor:predictor|jump
+  0.708 core_pipeline:core|mem_rec.rd -> core_pipeline:core|branch_predictor:predictor|ret
+  0.904 core_pipeline:core|mem_rec.rd -> core_pipeline:core|branch_predictor:predictor|counter
+  0.951 core_pipeline:core|pc_f -> perf_counters:counters|count
+
+Worst setup path between each pair of registers, seed 4, slow model, 400 worst paths searched:
+  -0.126 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|target
+  0.374 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|ret
+  0.374 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|tag
+  0.487 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|jump
+  0.777 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|counter
+  0.894 core_pipeline:core|wb_rec.rd -> core_pipeline:core|branch_predictor:predictor|valid

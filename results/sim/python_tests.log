@@ -1,0 +1,115 @@
+test_limits (tests.test_blackjack.BlackjackTest.test_limits) ... ok
+test_thousands_of_hands (tests.test_blackjack.BlackjackTest.test_thousands_of_hands) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.494s
+
+OK
+test_not_playing_loses_three_balls (tests.test_breakout.BreakoutTest.test_not_playing_loses_three_balls) ... ok
+test_playing_well_clears_walls (tests.test_breakout.BreakoutTest.test_playing_well_clears_walls) ... ok
+test_random_keys (tests.test_breakout.BreakoutTest.test_random_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.165s
+
+OK
+test_injected_bugs_are_caught (tests.test_fuzz.KernelFuzz.test_injected_bugs_are_caught) ... ok
+test_random_packets (tests.test_fuzz.KernelFuzz.test_random_packets) ... ok
+test_random_packets (tests.test_fuzz.SessionFuzz.test_random_packets)
+Intact packets with any payload, damaged ones and noise: never an exception, and the picture still recovers. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.218s
+
+OK
+test_clean_link (tests.test_link_tool.LinkToolTest.test_clean_link) ... ok
+test_echo_waits_for_the_window (tests.test_link_tool.LinkToolTest.test_echo_waits_for_the_window) ... ok
+test_errors_are_counted (tests.test_link_tool.LinkToolTest.test_errors_are_counted) ... ok
+test_gate (tests.test_link_tool.LinkToolTest.test_gate) ... ok
+test_pattern_matches_rtl (tests.test_link_tool.LinkToolTest.test_pattern_matches_rtl) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.034s
+
+OK
+test_bad_games_are_refused (tests.test_loading.LoadingTest.test_bad_games_are_refused) ... ok
+test_board_restarts_during_a_load (tests.test_loading.LoadingTest.test_board_restarts_during_a_load) ... ok
+test_chunks_out_of_order (tests.test_loading.LoadingTest.test_chunks_out_of_order)
+Any order, repeats, wrong sizes and other requests' chunks: only the next right one counts. ... ok
+test_crc32 (tests.test_loading.LoadingTest.test_crc32) ... ok
+test_game_files (tests.test_loading.LoadingTest.test_game_files) ... ok
+test_loads_every_size (tests.test_loading.LoadingTest.test_loads_every_size) ... ok
+test_loads_over_a_bad_link (tests.test_loading.LoadingTest.test_loads_over_a_bad_link) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.727s
+
+OK
+test_every_maze_can_be_finished (tests.test_maze.MazeTest.test_every_maze_can_be_finished) ... ok
+test_mazes_are_connected (tests.test_maze.MazeTest.test_mazes_are_connected) ... ok
+test_missed_ticks_are_made_up (tests.test_maze.MazeTest.test_missed_ticks_are_made_up)
+One picture that took four ticks moves the player as far as four pictures. ... ok
+test_random_play (tests.test_maze.MazeTest.test_random_play) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 28.941s
+
+OK
+test_after_the_end (tests.test_minesweeper.MinesweeperTest.test_after_the_end) ... ok
+test_flagged_cells_do_not_open (tests.test_minesweeper.MinesweeperTest.test_flagged_cells_do_not_open) ... ok
+test_held_arrow_repeats_and_time_counts (tests.test_minesweeper.MinesweeperTest.test_held_arrow_repeats_and_time_counts) ... ok
+test_random_play_matches_the_rules (tests.test_minesweeper.MinesweeperTest.test_random_play_matches_the_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 8.734s
+
+OK
+test_damage_is_detected_by_both (tests.test_protocol.KernelCode.test_damage_is_detected_by_both) ... ok
+test_drawing_is_clipped (tests.test_protocol.KernelCode.test_drawing_is_clipped) ... ok
+test_packets_are_the_same_both_ways (tests.test_protocol.KernelCode.test_packets_are_the_same_both_ways) ... ok
+test_random_bytes_never_break_the_c_decoder (tests.test_protocol.KernelCode.test_random_bytes_never_break_the_c_decoder) ... ok
+test_tiles (tests.test_protocol.KernelCode.test_tiles) ... ok
+test_board_restarts_mid_session (tests.test_protocol.SessionTest.test_board_restarts_mid_session) ... ok
+test_connects_and_repeats_keys (tests.test_protocol.SessionTest.test_connects_and_repeats_keys) ... ok
+test_frames_keys_and_picture (tests.test_protocol.SessionTest.test_frames_keys_and_picture) ... ok
+test_keeps_writing_when_idle (tests.test_protocol.SessionTest.test_keeps_writing_when_idle) ... ok
+test_refresh_after_loss_or_damage (tests.test_protocol.SessionTest.test_refresh_after_loss_or_damage) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.352s
+
+OK
+test_cannot_reverse_but_can_turn_round (tests.test_snake.SnakeTest.test_cannot_reverse_but_can_turn_round) ... ok
+test_full_board_speed_and_restart (tests.test_snake.SnakeTest.test_full_board_speed_and_restart)
+Follows a loop through every cell, right behind its own tail at the end, until it wins. ... ok
+test_random_play_matches_the_rules (tests.test_snake.SnakeTest.test_random_play_matches_the_rules) ... ok
+test_turns_are_made_at_once (tests.test_snake.SnakeTest.test_turns_are_made_at_once) ... ok
+test_wall (tests.test_snake.SnakeTest.test_wall) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.064s
+
+OK
+test_environment_plays_like_the_game (tests.test_snake_ai.SnakeAi.test_environment_plays_like_the_game)
+nn/env.c and the real snake.c, same seed and same random turns. ... ok
+test_network_on_the_cpu (tests.test_snake_ai.SnakeAi.test_network_on_the_cpu) ... ok
+test_requantize (tests.test_snake_ai.SnakeAi.test_requantize) ... ok
+test_whole_games_replay (tests.test_snake_ai.SnakeAi.test_whole_games_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.697s
+
+OK
+test_good_play_clears_lines (tests.test_tetris.TetrisTest.test_good_play_clears_lines) ... ok
+test_lines_and_points (tests.test_tetris.TetrisTest.test_lines_and_points)
+Four rows with one gap, filled by an upright I: one to four full rows, at two levels. ... ok
+test_random_keys_match_the_rules (tests.test_tetris.TetrisTest.test_random_keys_match_the_rules) ... ok
+test_speed_of_every_level (tests.test_tetris.TetrisTest.test_speed_of_every_level) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 7.873s
+
+OK
+
+51 tests in 11 files
+PC_TESTS_PASS

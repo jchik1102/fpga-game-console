@@ -1,0 +1,561 @@
+Pass Through NonSizing Optimizer
+PASS first_s1_d5_r-1.csv: 4 records
+PASS edges_s1_d5_r-1.csv: 10 records
+PASS overflow_s1_d5_r-1.csv: 70 records
+PASS reset_state_s1_d5_r-1.csv: 7 records
+PASS reject_m_word_reserved_s1_d5_r-1.csv: 4 records
+PASS reject_compressed_s1_d5_r-1.csv: 4 records
+PASS promoted_sub_s1_d5_r-1.csv: 5 records
+PASS promoted_addiw_s1_d5_r-1.csv: 5 records
+PASS promoted_shift_s1_d5_r-1.csv: 5 records
+PASS promoted_ecall_s1_d5_r-1.csv: 4 records
+PASS promoted_ebreak_s1_d5_r-1.csv: 4 records
+PASS promoted_fence_s1_d5_r-1.csv: 5 records
+PASS promoted_mul_s1_d5_r-1.csv: 5 records
+PASS random_1_s1_d5_r-1.csv: 232 records
+PASS random_7_s1_d5_r-1.csv: 232 records
+PASS random_42_s1_d5_r-1.csv: 232 records
+PASS alu64_s1_d5_r-1.csv: 155 records
+PASS word_ops_s1_d5_r-1.csv: 596 records
+PASS control_s1_d5_r-1.csv: 80 records
+PASS memory_sizes_s1_d5_r-1.csv: 167 records
+PASS array_loop_s1_d5_r-1.csv: 119 records
+PASS reset_store_s1_d5_r-1.csv: 7 records
+PASS fault_ecall_s1_d5_r-1.csv: 3 records
+PASS fault_ebreak_s1_d5_r-1.csv: 3 records
+PASS fault_jal_align_s1_d5_r-1.csv: 3 records
+PASS fault_branch_align_s1_d5_r-1.csv: 3 records
+PASS fault_jalr_align_s1_d5_r-1.csv: 4 records
+PASS fault_fetch_bounds_s1_d5_r-1.csv: 21 records
+PASS fault_fetch_high_s1_d5_r-1.csv: 21 records
+PASS fault_load_bounds_s1_d5_r-1.csv: 20 records
+PASS fault_store_bounds_s1_d5_r-1.csv: 20 records
+PASS fault_load_high_s1_d5_r-1.csv: 20 records
+PASS fault_store_high_s1_d5_r-1.csv: 20 records
+PASS fault_load_zero_s1_d5_r-1.csv: 3 records
+PASS fault_store_zero_s1_d5_r-1.csv: 3 records
+PASS fault_shift64_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_shiftw_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_1_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_2_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_3_s1_d5_r-1.csv: 3 records
+PASS fault_op_funct7_2_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_branch_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_load_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_store_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_jalr_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_csr_s1_d5_r-1.csv: 3 records
+PASS fault_mret_s1_d5_r-1.csv: 3 records
+PASS fault_load_align_1_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_1_s1_d5_r-1.csv: 4 records
+PASS fault_load_align_2_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_2_s1_d5_r-1.csv: 4 records
+PASS fault_load_align_3_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_3_s1_d5_r-1.csv: 4 records
+PASS promoted_divuw_s1_d5_r-1.csv: 4 records
+PASS promoted_fence_i_s1_d5_r-1.csv: 6 records
+PASS branch_untaken_align_s1_d5_r-1.csv: 4 records
+PASS fence_variants_s1_d5_r-1.csv: 8 records
+PASS rv64_random_11_s1_d5_r-1.csv: 642 records
+PASS rv64_random_29_s1_d5_r-1.csv: 629 records
+PASS rv64_random_97_s1_d5_r-1.csv: 629 records
+PASS m_mul_edges_s1_d5_r-1.csv: 925 records
+PASS m_div_edges_s1_d5_r-1.csv: 781 records
+PASS m_divw_edges_s1_d5_r-1.csv: 781 records
+PASS m_mixed_s1_d5_r-1.csv: 170 records
+PASS m_reset_s1_d5_r-1.csv: 39 records
+PASS m_reset_w_s1_d5_r-1.csv: 39 records
+PASS m_random_13_s1_d5_r-1.csv: 565 records
+PASS m_random_31_s1_d5_r-1.csv: 555 records
+PASS m_random_101_s1_d5_r-1.csv: 552 records
+PASS pipe_forward_s1_d5_r-1.csv: 51 records
+PASS pipe_redirect_s1_d5_r-1.csv: 43 records
+PASS pipe_kill_load_s1_d5_r-1.csv: 21 records
+PASS pipe_kill_store_s1_d5_r-1.csv: 21 records
+PASS pipe_trap_shadow_s1_d5_r-1.csv: 4 records
+PASS pipe_misaligned_shadow_s1_d5_r-1.csv: 3 records
+PASS pipe_random_3_s1_d5_r-1.csv: 761 records
+PASS pipe_random_17_s1_d5_r-1.csv: 770 records
+PASS pipe_random_59_s1_d5_r-1.csv: 768 records
+PASS pipe_ras_s1_d5_r-1.csv: 526 records
+PASS s4_csr_s1_d5_r-1.csv: 2 records
+PASS s4_wfi_s1_d5_r-1.csv: 2 records
+PASS s4_traps_s1_d5_r-1.csv: 6 records
+PASS s4_interrupt_s1_d5_r-1.csv: 5 records
+PASS asm_array_s1_d5_r-1.csv: 177 records
+PASS asm_muldiv_s1_d5_r-1.csv: 159 records
+PASS asm_fir_s1_d5_r-1.csv: 18010 records
+PASS first_s7_d0_r-1.csv: 4 records
+PASS edges_s7_d0_r-1.csv: 10 records
+PASS overflow_s7_d0_r-1.csv: 70 records
+PASS reset_state_s7_d0_r-1.csv: 7 records
+PASS random_1_s42_d9_r-1.csv: 232 records
+PASS random_7_s42_d9_r-1.csv: 232 records
+PASS random_42_s42_d9_r-1.csv: 232 records
+PASS rv64_random_11_s42_d9_r-1.csv: 642 records
+PASS rv64_random_29_s42_d9_r-1.csv: 629 records
+PASS rv64_random_97_s42_d9_r-1.csv: 629 records
+PASS control_s42_d9_r-1.csv: 80 records
+PASS memory_sizes_s42_d9_r-1.csv: 167 records
+PASS array_loop_s42_d9_r-1.csv: 119 records
+PASS reset_state_s1_d5_r4.csv: 7 records
+PASS reset_state_s1_d5_r6.csv: 7 records
+PASS reset_state_s1_d5_r10.csv: 7 records
+PASS reset_state_s1_d5_r20.csv: 8 records
+PASS reset_state_s1_d5_r30.csv: 10 records
+PASS reset_store_s1_d9_r-1_m1.csv: 10 records
+PASS reset_store_s1_d9_r-1_m2.csv: 8 records
+PASS reset_store_s1_d9_r-1_m3.csv: 10 records
+PASS m_random_13_s42_d9_r-1.csv: 565 records
+PASS m_random_31_s42_d9_r-1.csv: 555 records
+PASS m_random_101_s42_d9_r-1.csv: 552 records
+PASS m_mixed_s42_d9_r-1.csv: 170 records
+PASS asm_muldiv_s42_d9_r-1.csv: 159 records
+PASS m_divw_edges_s42_d9_r-1.csv: 781 records
+PASS m_random_13_s7_d0_r-1.csv: 565 records
+PASS m_mixed_s7_d0_r-1.csv: 170 records
+PASS m_mul_edges_s7_d0_r-1.csv: 925 records
+PASS m_reset_s1_d5_r0_m4.csv: 73 records
+PASS m_reset_s1_d5_r1_m4.csv: 73 records
+PASS m_reset_s1_d5_r31_m4.csv: 73 records
+PASS m_reset_s1_d5_r63_m4.csv: 73 records
+PASS m_reset_s1_d5_r64_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r0_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r15_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r31_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r32_m4.csv: 73 records
+PASS m_reset_s1_d5_r-1_m5.csv: 73 records
+PASS m_reset_w_s1_d5_r-1_m5.csv: 73 records
+PASS m_reset_s1_d5_r-1_m6.csv: 73 records
+PASS m_reset_w_s1_d5_r-1_m6.csv: 73 records
+PASS m_mixed_s29_d3_r150.csv: 176 records
+PASS m_mixed_s29_d3_r900.csv: 203 records
+PASS m_mixed_s29_d3_r2500.csv: 268 records
+PASS: 132 traces, 38972 records
+Pass Through NonSizing Optimizer
+PASS first_s1_d5_r-1.csv: 4 records
+PASS edges_s1_d5_r-1.csv: 10 records
+PASS overflow_s1_d5_r-1.csv: 70 records
+PASS reset_state_s1_d5_r-1.csv: 7 records
+PASS reject_m_word_reserved_s1_d5_r-1.csv: 4 records
+PASS reject_compressed_s1_d5_r-1.csv: 4 records
+PASS promoted_sub_s1_d5_r-1.csv: 5 records
+PASS promoted_addiw_s1_d5_r-1.csv: 5 records
+PASS promoted_shift_s1_d5_r-1.csv: 5 records
+PASS promoted_ecall_s1_d5_r-1.csv: 4 records
+PASS promoted_ebreak_s1_d5_r-1.csv: 4 records
+PASS promoted_fence_s1_d5_r-1.csv: 5 records
+PASS promoted_mul_s1_d5_r-1.csv: 5 records
+PASS random_1_s1_d5_r-1.csv: 232 records
+PASS random_7_s1_d5_r-1.csv: 232 records
+PASS random_42_s1_d5_r-1.csv: 232 records
+PASS alu64_s1_d5_r-1.csv: 155 records
+PASS word_ops_s1_d5_r-1.csv: 596 records
+PASS control_s1_d5_r-1.csv: 80 records
+PASS memory_sizes_s1_d5_r-1.csv: 167 records
+PASS array_loop_s1_d5_r-1.csv: 119 records
+PASS reset_store_s1_d5_r-1.csv: 7 records
+PASS fault_ecall_s1_d5_r-1.csv: 3 records
+PASS fault_ebreak_s1_d5_r-1.csv: 3 records
+PASS fault_jal_align_s1_d5_r-1.csv: 3 records
+PASS fault_branch_align_s1_d5_r-1.csv: 3 records
+PASS fault_jalr_align_s1_d5_r-1.csv: 4 records
+PASS fault_fetch_bounds_s1_d5_r-1.csv: 21 records
+PASS fault_fetch_high_s1_d5_r-1.csv: 21 records
+PASS fault_load_bounds_s1_d5_r-1.csv: 20 records
+PASS fault_store_bounds_s1_d5_r-1.csv: 20 records
+PASS fault_load_high_s1_d5_r-1.csv: 20 records
+PASS fault_store_high_s1_d5_r-1.csv: 20 records
+PASS fault_load_zero_s1_d5_r-1.csv: 3 records
+PASS fault_store_zero_s1_d5_r-1.csv: 3 records
+PASS fault_shift64_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_shiftw_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_1_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_2_s1_d5_r-1.csv: 3 records
+PASS fault_m_word_reserved_3_s1_d5_r-1.csv: 3 records
+PASS fault_op_funct7_2_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_branch_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_load_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_store_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_jalr_reserved_s1_d5_r-1.csv: 3 records
+PASS fault_csr_s1_d5_r-1.csv: 4 records
+PASS fault_mret_s1_d5_r-1.csv: 4 records
+PASS fault_load_align_1_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_1_s1_d5_r-1.csv: 4 records
+PASS fault_load_align_2_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_2_s1_d5_r-1.csv: 4 records
+PASS fault_load_align_3_s1_d5_r-1.csv: 4 records
+PASS fault_store_align_3_s1_d5_r-1.csv: 4 records
+PASS promoted_divuw_s1_d5_r-1.csv: 4 records
+PASS promoted_fence_i_s1_d5_r-1.csv: 6 records
+PASS branch_untaken_align_s1_d5_r-1.csv: 4 records
+PASS fence_variants_s1_d5_r-1.csv: 8 records
+PASS rv64_random_11_s1_d5_r-1.csv: 642 records
+PASS rv64_random_29_s1_d5_r-1.csv: 629 records
+PASS rv64_random_97_s1_d5_r-1.csv: 629 records
+PASS m_mul_edges_s1_d5_r-1.csv: 925 records
+PASS m_div_edges_s1_d5_r-1.csv: 781 records
+PASS m_divw_edges_s1_d5_r-1.csv: 781 records
+PASS m_mixed_s1_d5_r-1.csv: 170 records
+PASS m_reset_s1_d5_r-1.csv: 39 records
+PASS m_reset_w_s1_d5_r-1.csv: 39 records
+PASS m_random_13_s1_d5_r-1.csv: 565 records
+PASS m_random_31_s1_d5_r-1.csv: 555 records
+PASS m_random_101_s1_d5_r-1.csv: 552 records
+PASS pipe_forward_s1_d5_r-1.csv: 51 records
+PASS pipe_redirect_s1_d5_r-1.csv: 43 records
+PASS pipe_kill_load_s1_d5_r-1.csv: 21 records
+PASS pipe_kill_store_s1_d5_r-1.csv: 21 records
+PASS pipe_trap_shadow_s1_d5_r-1.csv: 4 records
+PASS pipe_misaligned_shadow_s1_d5_r-1.csv: 3 records
+PASS pipe_random_3_s1_d5_r-1.csv: 761 records
+PASS pipe_random_17_s1_d5_r-1.csv: 770 records
+PASS pipe_random_59_s1_d5_r-1.csv: 768 records
+PASS pipe_ras_s1_d5_r-1.csv: 526 records
+PASS s4_csr_s1_d5_r-1.csv: 127 records
+PASS s4_wfi_s1_d5_r-1.csv: 5 records
+PASS s4_traps_s1_d5_r-1.csv: 245 records
+PASS s4_interrupt_s1_d5_r-1.csv: 390 records
+PASS asm_array_s1_d5_r-1.csv: 177 records
+PASS asm_muldiv_s1_d5_r-1.csv: 159 records
+PASS asm_fir_s1_d5_r-1.csv: 18010 records
+PASS first_s7_d0_r-1.csv: 4 records
+PASS edges_s7_d0_r-1.csv: 10 records
+PASS overflow_s7_d0_r-1.csv: 70 records
+PASS reset_state_s7_d0_r-1.csv: 7 records
+PASS reject_m_word_reserved_s7_d0_r-1.csv: 4 records
+PASS reject_compressed_s7_d0_r-1.csv: 4 records
+PASS promoted_sub_s7_d0_r-1.csv: 5 records
+PASS promoted_addiw_s7_d0_r-1.csv: 5 records
+PASS promoted_shift_s7_d0_r-1.csv: 5 records
+PASS promoted_ecall_s7_d0_r-1.csv: 4 records
+PASS promoted_ebreak_s7_d0_r-1.csv: 4 records
+PASS promoted_fence_s7_d0_r-1.csv: 5 records
+PASS promoted_mul_s7_d0_r-1.csv: 5 records
+PASS random_1_s7_d0_r-1.csv: 232 records
+PASS random_7_s7_d0_r-1.csv: 232 records
+PASS random_42_s7_d0_r-1.csv: 232 records
+PASS alu64_s7_d0_r-1.csv: 155 records
+PASS word_ops_s7_d0_r-1.csv: 596 records
+PASS control_s7_d0_r-1.csv: 80 records
+PASS memory_sizes_s7_d0_r-1.csv: 167 records
+PASS array_loop_s7_d0_r-1.csv: 119 records
+PASS reset_store_s7_d0_r-1.csv: 7 records
+PASS fault_ecall_s7_d0_r-1.csv: 3 records
+PASS fault_ebreak_s7_d0_r-1.csv: 3 records
+PASS fault_jal_align_s7_d0_r-1.csv: 3 records
+PASS fault_branch_align_s7_d0_r-1.csv: 3 records
+PASS fault_jalr_align_s7_d0_r-1.csv: 4 records
+PASS fault_fetch_bounds_s7_d0_r-1.csv: 21 records
+PASS fault_fetch_high_s7_d0_r-1.csv: 21 records
+PASS fault_load_bounds_s7_d0_r-1.csv: 20 records
+PASS fault_store_bounds_s7_d0_r-1.csv: 20 records
+PASS fault_load_high_s7_d0_r-1.csv: 20 records
+PASS fault_store_high_s7_d0_r-1.csv: 20 records
+PASS fault_load_zero_s7_d0_r-1.csv: 3 records
+PASS fault_store_zero_s7_d0_r-1.csv: 3 records
+PASS fault_shift64_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_shiftw_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_m_word_reserved_1_s7_d0_r-1.csv: 3 records
+PASS fault_m_word_reserved_2_s7_d0_r-1.csv: 3 records
+PASS fault_m_word_reserved_3_s7_d0_r-1.csv: 3 records
+PASS fault_op_funct7_2_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_branch_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_load_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_store_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_jalr_reserved_s7_d0_r-1.csv: 3 records
+PASS fault_csr_s7_d0_r-1.csv: 4 records
+PASS fault_mret_s7_d0_r-1.csv: 4 records
+PASS fault_load_align_1_s7_d0_r-1.csv: 4 records
+PASS fault_store_align_1_s7_d0_r-1.csv: 4 records
+PASS fault_load_align_2_s7_d0_r-1.csv: 4 records
+PASS fault_store_align_2_s7_d0_r-1.csv: 4 records
+PASS fault_load_align_3_s7_d0_r-1.csv: 4 records
+PASS fault_store_align_3_s7_d0_r-1.csv: 4 records
+PASS promoted_divuw_s7_d0_r-1.csv: 4 records
+PASS promoted_fence_i_s7_d0_r-1.csv: 6 records
+PASS branch_untaken_align_s7_d0_r-1.csv: 4 records
+PASS fence_variants_s7_d0_r-1.csv: 8 records
+PASS rv64_random_11_s7_d0_r-1.csv: 642 records
+PASS rv64_random_29_s7_d0_r-1.csv: 629 records
+PASS rv64_random_97_s7_d0_r-1.csv: 629 records
+PASS m_mul_edges_s7_d0_r-1.csv: 925 records
+PASS m_div_edges_s7_d0_r-1.csv: 781 records
+PASS m_divw_edges_s7_d0_r-1.csv: 781 records
+PASS m_mixed_s7_d0_r-1.csv: 170 records
+PASS m_reset_s7_d0_r-1.csv: 39 records
+PASS m_reset_w_s7_d0_r-1.csv: 39 records
+PASS m_random_13_s7_d0_r-1.csv: 565 records
+PASS m_random_31_s7_d0_r-1.csv: 555 records
+PASS m_random_101_s7_d0_r-1.csv: 552 records
+PASS pipe_forward_s7_d0_r-1.csv: 51 records
+PASS pipe_redirect_s7_d0_r-1.csv: 43 records
+PASS pipe_kill_load_s7_d0_r-1.csv: 21 records
+PASS pipe_kill_store_s7_d0_r-1.csv: 21 records
+PASS pipe_trap_shadow_s7_d0_r-1.csv: 4 records
+PASS pipe_misaligned_shadow_s7_d0_r-1.csv: 3 records
+PASS pipe_random_3_s7_d0_r-1.csv: 761 records
+PASS pipe_random_17_s7_d0_r-1.csv: 770 records
+PASS pipe_random_59_s7_d0_r-1.csv: 768 records
+PASS pipe_ras_s7_d0_r-1.csv: 526 records
+PASS s4_csr_s7_d0_r-1.csv: 127 records
+PASS s4_wfi_s7_d0_r-1.csv: 5 records
+PASS s4_traps_s7_d0_r-1.csv: 245 records
+PASS s4_interrupt_s7_d0_r-1.csv: 390 records
+PASS asm_array_s7_d0_r-1.csv: 177 records
+PASS asm_muldiv_s7_d0_r-1.csv: 159 records
+PASS asm_fir_s7_d0_r-1.csv: 18010 records
+PASS random_1_s42_d9_r-1.csv: 232 records
+PASS random_7_s42_d9_r-1.csv: 232 records
+PASS random_42_s42_d9_r-1.csv: 232 records
+PASS rv64_random_11_s42_d9_r-1.csv: 642 records
+PASS rv64_random_29_s42_d9_r-1.csv: 629 records
+PASS rv64_random_97_s42_d9_r-1.csv: 629 records
+PASS control_s42_d9_r-1.csv: 80 records
+PASS memory_sizes_s42_d9_r-1.csv: 167 records
+PASS array_loop_s42_d9_r-1.csv: 119 records
+PASS pipe_forward_s42_d9_r-1.csv: 51 records
+PASS pipe_redirect_s42_d9_r-1.csv: 43 records
+PASS pipe_ras_s42_d9_r-1.csv: 526 records
+PASS pipe_random_3_s42_d9_r-1.csv: 761 records
+PASS pipe_random_17_s42_d9_r-1.csv: 770 records
+PASS pipe_random_59_s42_d9_r-1.csv: 768 records
+PASS asm_array_s42_d9_r-1.csv: 177 records
+PASS asm_muldiv_s42_d9_r-1.csv: 159 records
+PASS pipe_forward_s3_d2_r-1.csv: 51 records
+PASS pipe_redirect_s3_d2_r-1.csv: 43 records
+PASS pipe_ras_s3_d2_r-1.csv: 526 records
+PASS pipe_kill_load_s3_d2_r-1.csv: 21 records
+PASS pipe_kill_store_s3_d2_r-1.csv: 21 records
+PASS pipe_random_3_s3_d2_r-1.csv: 761 records
+PASS pipe_random_17_s3_d2_r-1.csv: 770 records
+PASS pipe_random_59_s3_d2_r-1.csv: 768 records
+PASS m_mixed_s3_d2_r-1.csv: 170 records
+PASS reset_state_s1_d5_r4.csv: 7 records
+PASS reset_state_s1_d5_r6.csv: 7 records
+PASS reset_state_s1_d5_r10.csv: 7 records
+PASS reset_state_s1_d5_r20.csv: 11 records
+PASS reset_state_s1_d5_r30.csv: 7 records
+PASS reset_store_s1_d9_r-1_m1.csv: 10 records
+PASS reset_store_s1_d9_r-1_m2.csv: 8 records
+PASS reset_store_s1_d9_r-1_m3.csv: 10 records
+PASS m_random_13_s42_d9_r-1.csv: 565 records
+PASS m_random_31_s42_d9_r-1.csv: 555 records
+PASS m_random_101_s42_d9_r-1.csv: 552 records
+PASS m_mixed_s42_d9_r-1.csv: 170 records
+PASS asm_muldiv_s42_d9_r-1.csv: 159 records
+PASS m_divw_edges_s42_d9_r-1.csv: 781 records
+PASS m_reset_s1_d5_r0_m4.csv: 73 records
+PASS m_reset_s1_d5_r1_m4.csv: 73 records
+PASS m_reset_s1_d5_r31_m4.csv: 73 records
+PASS m_reset_s1_d5_r63_m4.csv: 73 records
+PASS m_reset_s1_d5_r64_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r0_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r15_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r31_m4.csv: 73 records
+PASS m_reset_w_s1_d5_r32_m4.csv: 73 records
+PASS m_reset_s1_d5_r-1_m5.csv: 73 records
+PASS m_reset_w_s1_d5_r-1_m5.csv: 73 records
+PASS m_reset_s1_d5_r-1_m6.csv: 73 records
+PASS m_reset_w_s1_d5_r-1_m6.csv: 73 records
+PASS m_mixed_s29_d3_r150.csv: 176 records
+PASS m_mixed_s29_d3_r900.csv: 209 records
+PASS m_mixed_s29_d3_r2500.csv: 281 records
+PASS pipe_random_3_s5_d4_r40.csv: 773 records
+PASS pipe_forward_s5_d4_r40.csv: 61 records
+PASS pipe_random_3_s5_d4_r95.csv: 793 records
+PASS pipe_forward_s5_d4_r95.csv: 79 records
+PASS pipe_random_3_s5_d4_r300.csv: 864 records
+PASS pipe_forward_s5_d4_r300.csv: 93 records
+PASS pipe_random_3_s5_d4_r1200.csv: 909 records
+PASS pipe_forward_s5_d4_r1200.csv: 51 records
+PASS s4_interrupt_s3_d4_r-1_i120.csv: 1554 records
+PASS s4_csr_s3_d4_r-1_i120.csv: 127 records
+PASS s4_traps_s3_d4_r-1_i120.csv: 245 records
+PASS pipe_random_3_s3_d4_r-1_i120.csv: 761 records
+PASS m_mixed_s3_d4_r-1_i120.csv: 170 records
+PASS memory_sizes_s3_d4_r-1_i120.csv: 167 records
+PASS s4_interrupt_s9_d0_r-1_i300.csv: 678 records
+PASS s4_interrupt_s21_d7_r-1_i60.csv: 5142 records
+PASS pipe_forward_s21_d7_r-1_i60.csv: 51 records
+PASS asm_muldiv_s21_d7_r-1_i60.csv: 159 records
+PASS s4_interrupt_s5_d3_r2000_i90.csv: 2468 records
+PASS s4_interrupt_s5_d3_r4500_i90.csv: 2606 records
+PASS: 248 traces, 92699 records
+PASS identical retirements: first, 4 records
+PASS identical retirements: edges, 10 records
+PASS identical retirements: overflow, 70 records
+PASS identical retirements: reset_state, 7 records
+PASS identical retirements: reject_m_word_reserved, 4 records
+PASS identical retirements: reject_compressed, 4 records
+PASS identical retirements: promoted_sub, 5 records
+PASS identical retirements: promoted_addiw, 5 records
+PASS identical retirements: promoted_shift, 5 records
+PASS identical retirements: promoted_ecall, 4 records
+PASS identical retirements: promoted_ebreak, 4 records
+PASS identical retirements: promoted_fence, 5 records
+PASS identical retirements: promoted_mul, 5 records
+PASS identical retirements: random_1, 232 records
+PASS identical retirements: random_7, 232 records
+PASS identical retirements: random_42, 232 records
+PASS identical retirements: alu64, 155 records
+PASS identical retirements: word_ops, 596 records
+PASS identical retirements: control, 80 records
+PASS identical retirements: memory_sizes, 167 records
+PASS identical retirements: array_loop, 119 records
+PASS identical retirements: reset_store, 7 records
+PASS identical retirements: fault_ecall, 3 records
+PASS identical retirements: fault_ebreak, 3 records
+PASS identical retirements: fault_jal_align, 3 records
+PASS identical retirements: fault_branch_align, 3 records
+PASS identical retirements: fault_jalr_align, 4 records
+PASS identical retirements: fault_fetch_bounds, 21 records
+PASS identical retirements: fault_fetch_high, 21 records
+PASS identical retirements: fault_load_bounds, 20 records
+PASS identical retirements: fault_store_bounds, 20 records
+PASS identical retirements: fault_load_high, 20 records
+PASS identical retirements: fault_store_high, 20 records
+PASS identical retirements: fault_load_zero, 3 records
+PASS identical retirements: fault_store_zero, 3 records
+PASS identical retirements: fault_shift64_reserved, 3 records
+PASS identical retirements: fault_shiftw_reserved, 3 records
+PASS identical retirements: fault_m_word_reserved_1, 3 records
+PASS identical retirements: fault_m_word_reserved_2, 3 records
+PASS identical retirements: fault_m_word_reserved_3, 3 records
+PASS identical retirements: fault_op_funct7_2_reserved, 3 records
+PASS identical retirements: fault_branch_reserved, 3 records
+PASS identical retirements: fault_load_reserved, 3 records
+PASS identical retirements: fault_store_reserved, 3 records
+PASS identical retirements: fault_jalr_reserved, 3 records
+PASS identical retirements: fault_load_align_1, 4 records
+PASS identical retirements: fault_store_align_1, 4 records
+PASS identical retirements: fault_load_align_2, 4 records
+PASS identical retirements: fault_store_align_2, 4 records
+PASS identical retirements: fault_load_align_3, 4 records
+PASS identical retirements: fault_store_align_3, 4 records
+PASS identical retirements: promoted_divuw, 4 records
+PASS identical retirements: promoted_fence_i, 6 records
+PASS identical retirements: branch_untaken_align, 4 records
+PASS identical retirements: fence_variants, 8 records
+PASS identical retirements: rv64_random_11, 642 records
+PASS identical retirements: rv64_random_29, 629 records
+PASS identical retirements: rv64_random_97, 629 records
+PASS identical retirements: m_mul_edges, 925 records
+PASS identical retirements: m_div_edges, 781 records
+PASS identical retirements: m_divw_edges, 781 records
+PASS identical retirements: m_mixed, 170 records
+PASS identical retirements: m_reset, 39 records
+PASS identical retirements: m_reset_w, 39 records
+PASS identical retirements: m_random_13, 565 records
+PASS identical retirements: m_random_31, 555 records
+PASS identical retirements: m_random_101, 552 records
+PASS identical retirements: pipe_forward, 51 records
+PASS identical retirements: pipe_redirect, 43 records
+PASS identical retirements: pipe_kill_load, 21 records
+PASS identical retirements: pipe_kill_store, 21 records
+PASS identical retirements: pipe_trap_shadow, 4 records
+PASS identical retirements: pipe_misaligned_shadow, 3 records
+PASS identical retirements: pipe_random_3, 761 records
+PASS identical retirements: pipe_random_17, 770 records
+PASS identical retirements: pipe_random_59, 768 records
+PASS identical retirements: pipe_ras, 526 records
+PASS identical retirements: asm_array, 177 records
+PASS identical retirements: asm_muldiv, 159 records
+PASS identical retirements: asm_fir, 18010 records
+PASS: 80 programs, 29793 identical records
+PASS: detected 16 multicycle and 8 pipeline deliberate corruptions of actual RTL outputs
+PASS Spike/Python: first, 3 commits
+PASS Spike/Python: edges, 9 commits
+PASS Spike/Python: overflow, 69 commits
+PASS Spike/Python: reset_state, 6 commits
+PASS Spike/Python: reject_m_word_reserved, 3 commits
+PASS Spike/Python: reject_compressed, 3 commits
+PASS Spike/Python: promoted_sub, 4 commits
+PASS Spike/Python: promoted_addiw, 4 commits
+PASS Spike/Python: promoted_shift, 4 commits
+PASS Spike/Python: promoted_ecall, 3 commits
+PASS Spike/Python: promoted_ebreak, 3 commits
+PASS Spike/Python: promoted_fence, 4 commits
+PASS Spike/Python: promoted_mul, 4 commits
+PASS Spike/Python: random_1, 231 commits
+PASS Spike/Python: random_7, 231 commits
+PASS Spike/Python: random_42, 231 commits
+PASS Spike/Python: alu64, 154 commits
+PASS Spike/Python: word_ops, 595 commits
+PASS Spike/Python: control, 79 commits
+PASS Spike/Python: memory_sizes, 166 commits
+PASS Spike/Python: array_loop, 118 commits
+PASS Spike/Python: reset_store, 6 commits
+PASS Spike/Python: fault_ecall, 2 commits
+PASS Spike/Python: fault_ebreak, 2 commits
+PASS Spike/Python: fault_jal_align, 2 commits
+PASS Spike/Python: fault_branch_align, 2 commits
+PASS Spike/Python: fault_jalr_align, 3 commits
+PASS Spike/Python: fault_fetch_bounds, 20 commits
+PASS Spike/Python: fault_fetch_high, 20 commits
+PASS Spike/Python: fault_load_bounds, 19 commits
+PASS Spike/Python: fault_store_bounds, 19 commits
+PASS Spike/Python: fault_load_high, 19 commits
+PASS Spike/Python: fault_store_high, 19 commits
+PASS Spike/Python: fault_load_zero, 2 commits
+PASS Spike/Python: fault_store_zero, 2 commits
+PASS Spike/Python: fault_shift64_reserved, 2 commits
+PASS Spike/Python: fault_shiftw_reserved, 2 commits
+PASS Spike/Python: fault_m_word_reserved_1, 2 commits
+PASS Spike/Python: fault_m_word_reserved_2, 2 commits
+PASS Spike/Python: fault_m_word_reserved_3, 2 commits
+PASS Spike/Python: fault_op_funct7_2_reserved, 2 commits
+PASS Spike/Python: fault_branch_reserved, 2 commits
+PASS Spike/Python: fault_load_reserved, 2 commits
+PASS Spike/Python: fault_store_reserved, 2 commits
+PASS Spike/Python: fault_jalr_reserved, 2 commits
+PASS Spike/Python: fault_csr, 3 commits
+PASS Spike/Python: fault_mret, 3 commits
+PASS Spike/Python: fault_load_align_1, 3 commits
+PASS Spike/Python: fault_store_align_1, 3 commits
+PASS Spike/Python: fault_load_align_2, 3 commits
+PASS Spike/Python: fault_store_align_2, 3 commits
+PASS Spike/Python: fault_load_align_3, 3 commits
+PASS Spike/Python: fault_store_align_3, 3 commits
+PASS Spike/Python: promoted_divuw, 3 commits
+PASS Spike/Python: promoted_fence_i, 5 commits
+PASS Spike/Python: branch_untaken_align, 3 commits
+PASS Spike/Python: fence_variants, 7 commits
+PASS Spike/Python: rv64_random_11, 641 commits
+PASS Spike/Python: rv64_random_29, 628 commits
+PASS Spike/Python: rv64_random_97, 628 commits
+PASS Spike/Python: m_mul_edges, 924 commits
+PASS Spike/Python: m_div_edges, 780 commits
+PASS Spike/Python: m_divw_edges, 780 commits
+PASS Spike/Python: m_mixed, 169 commits
+PASS Spike/Python: m_reset, 38 commits
+PASS Spike/Python: m_reset_w, 38 commits
+PASS Spike/Python: m_random_13, 564 commits
+PASS Spike/Python: m_random_31, 554 commits
+PASS Spike/Python: m_random_101, 551 commits
+PASS Spike/Python: pipe_forward, 50 commits
+PASS Spike/Python: pipe_redirect, 42 commits
+PASS Spike/Python: pipe_kill_load, 20 commits
+PASS Spike/Python: pipe_kill_store, 20 commits
+PASS Spike/Python: pipe_trap_shadow, 3 commits
+PASS Spike/Python: pipe_misaligned_shadow, 2 commits
+PASS Spike/Python: pipe_random_3, 760 commits
+PASS Spike/Python: pipe_random_17, 769 commits
+PASS Spike/Python: pipe_random_59, 767 commits
+PASS Spike/Python: pipe_ras, 525 commits
+PASS Spike/Python: s4_csr, 126 commits
+PASS Spike/Python: s4_traps, 231 commits
+PASS Spike/Python: s4_interrupt, 389 commits
+PASS Spike/Python: asm_array, 176 commits
+PASS Spike/Python: asm_muldiv, 158 commits
+PASS Spike/Python: asm_fir, 18009 commits
+PASS Spike/Python: s5_sdram, 314 commits
+PASS Spike/Python: s5_random_5, 845 commits
+PASS Spike/Python: s5_random_23, 810 commits
+PASS Spike/Python: s6_icache, 513 commits
+PASS Spike/Python: s6_dcache, 301 commits
+PASS Spike/Python: s6_fetch_end, 23 commits
+PASS Spike/Python: s6_random_7, 3949 commits
+PASS Spike/Python: s6_random_19, 3894 commits
+PASS Spike/Python: s7_matmul_sw, 3430 commits
+GROUP_PASS: cores

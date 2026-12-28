@@ -1,0 +1,10 @@
+ai_board_test: DE10-Lite (10M50DAF484C7G), the network plays Snake on the accelerator
+date: 2026-12-27T02:07:04-07:00
+commit: afac603f69ae9936f2d363093b7348b13f2cf8c6
+150 s, 29 of 29 screen CRCs equal, no lost or damaged packets
+replayed on the PC, every output of every step equal to the integer model: REPLAY_PASS 8 games, 3891 steps, scores [42, 23, 42, 51, 48, 23, 41, 34]
+reading the board into the network's inputs (CPU): median 5440 cycles (109 us at 50 MHz), max 6348
+network on the CPU, C loop at -O2: median 702800 cycles (14056 us at 50 MHz), max 704868
+network on the accelerator, with writing inputs and reading outputs: median 14004 cycles (280 us at 50 MHz), max 14609
+accelerator against that CPU loop: 50.2 times faster over 3891 steps; loading the weights once is not counted
+AI_BOARD_PASS

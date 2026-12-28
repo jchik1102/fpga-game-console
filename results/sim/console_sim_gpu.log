@@ -1,0 +1,57 @@
+keys: CONSOLE_TB_DONE sent=1840 received=11704 frames=52 cycles=5903
+  frames compared with the FPGA's RAM: 35, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0002e5ec present 0000beec whole 000131a3 bad packets 0002 link losses 0000
+hang: CONSOLE_TB_DONE sent=1505 received=12606 frames=58 cycles=6503
+  frames compared with the FPGA's RAM: 32, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 1
+  kernel: cycles (hex): draw 0002e5ec present 0000beec whole 000134b1 bad packets 0000 link losses 0001
+resume: CONSOLE_TB_DONE sent=1418 received=12717 frames=55 cycles=6202
+  frames compared with the FPGA's RAM: 29, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 1
+  kernel: cycles (hex): draw 0002e5ec present 0000beec whole 00013f3a bad packets 0000 link losses 0001
+reset: CONSOLE_TB_DONE sent=1412 received=8732 frames=47 cycles=5502
+  frames compared with the FPGA's RAM: 17, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 00012480 present 0000089f whole 0000b23f bad packets 0000 link losses 0000
+play: CONSOLE_TB_DONE sent=3254 received=7517 frames=80 cycles=8978
+  frames compared with the FPGA's RAM: 17, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 000351da present 00010f28 whole 0000b19b bad packets 0000 link losses 0000
+switch: CONSOLE_TB_DONE sent=4559 received=13551 frames=86 cycles=9881
+  frames compared with the FPGA's RAM: 36, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 000351dd present 0000faf6 whole 0000b19b bad packets 0000 link losses 0000
+trap: CONSOLE_TB_DONE sent=1782 received=13441 frames=79 cycles=9003
+  frames compared with the FPGA's RAM: 31, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: GAME trap, cause 07 pc 90100068 addr 0000000000000008
+  kernel: cycles (hex): draw 0002e5ec present 00010d21 whole 0000b19b bad packets 0000 link losses 0000
+stuck: CONSOLE_TB_DONE sent=821 received=11129 frames=91 cycles=10651
+  frames compared with the FPGA's RAM: 20, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: GAME hung, pc 90100060
+  kernel: cycles (hex): draw 0002e5ec present 0000c467 whole 00010410 bad packets 0000 link losses 0000
+badload: CONSOLE_TB_DONE sent=7368 received=11251 frames=61 cycles=7332
+  frames compared with the FPGA's RAM: 17, all equal
+  games run: 1, load requests: 2, refused: 1, packets cut off: 0
+  kernel: cycles (hex): draw 000351d6 present 00010f27 whole 0000b19b bad packets 0001 link losses 0000
+midload: CONSOLE_TB_DONE sent=2569 received=11541 frames=60 cycles=7005
+  frames compared with the FPGA's RAM: 26, all equal
+  games run: 1, load requests: 3, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0002e5ec present 0000d112 whole 0000c1a4 bad packets 0000 link losses 0000
+maze: CONSOLE_TB_DONE sent=11240 received=5896 frames=87 cycles=10988
+  frames compared with the FPGA's RAM: 14, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0002b33b present 0000b6b0 whole 0000b39a bad packets 0000 link losses 0000
+mazestop: CONSOLE_TB_DONE sent=33543 received=13688 frames=95 cycles=15607
+  frames compared with the FPGA's RAM: 24, all equal
+  games run: 3, load requests: 3, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0002b3e4 present 0000b6b2 whole 0000b39a bad packets 0000 link losses 0000
+bench: CONSOLE_TB_DONE sent=11715 received=14187 frames=134 cycles=25837
+  frames compared with the FPGA's RAM: 13, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: BENCH 2 soft 4852746 most 5397758 gpu 45737 most 47219 equal 2 tri 16 check 1298713439
+  kernel: WALK 5 ticks 6 draw 106519 most 213290
+  kernel: cycles (hex): draw 0054fa46 present 00012ac4 whole 0000b39a bad packets 0000 link losses 0000
+CONSOLE_SIM_PASS

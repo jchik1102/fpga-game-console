@@ -1,0 +1,6 @@
+games_board_test: DE10-Lite (10M50DAF484C7G), 3D Maze only, image with the GPU
+date: 2026-12-27T02:09:43-07:00
+commit: afac603f69ae9936f2d363093b7348b13f2cf8c6
+3D MAZE: 10688 bytes, loaded in 168 ms; 600 s played, 599 of 599 screen CRCs equal, 17999 frames, slowest frame 2.1 ms to draw and 22.3 ms to send, 12.8 KB/s
+packets damaged or lost: 0 in either direction
+GAMES_BOARD_PASS

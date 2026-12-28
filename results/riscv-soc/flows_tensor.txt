@@ -1,0 +1,8 @@
+riscv-soc ba69f4db310bbdfc19578a4a32803a64243da7f9, flows outside make test
+Run in pieces in three clones on 2026-12-22 with the steps of scripts/check_riscv_soc_flows.sh.
+questa: pass (QUESTA_DONE: units, cores, integration)
+questa_traces: pass (TRACES_IDENTICAL)
+synthesize: pass (SYNTHESIS_PASS: Analysis & Synthesis only; placement/timing/board not tested)
+vivado: pass (VIVADO_PASS top=synthesis_top part=xc7a100tcsg324-1 wns_ns=1.687 whs_ns=0.092 fmax_mhz=54.61 (worst clock period 20.000 ns) slice_luts=12690 slice_registers=955)
+soc_ddr3: pass (DDR3_SOC_PASS)
+arty: pass (ARTY_PASS top=arty_ddr3_top part=xc7a100tcsg324-1 wns_ns=1.102 whs_ns=0.012 slice_luts=16914 slice_registers=12737 bram_tiles=24 dsps=0 unrouted_nets=0 image_wo)

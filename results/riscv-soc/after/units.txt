@@ -1,0 +1,104 @@
+240 passed in 2.50s
+Pass Through NonSizing Optimizer
+Pass Through NonSizing Optimizer
+ASSERTION_OBSERVED_PASS
+ASSERTION_TEST_PASS
+QUALIFICATION_PASS: UVM, constrained randomization, coverage export, assertion pass and deliberate failure
+Pass Through NonSizing Optimizer
+RAM_TEST_PASS checks=96 accepted_requests=26
+Pass Through NonSizing Optimizer
+MULDIV_TEST_PASS vectors=10725 accepted=10829 completed=10789 canceled=40 cancel_tests=56 ignored_starts=167106 back_to_back=2771 changed_input_cycles=501421 start_during_cancel=25
+MULDIV_TEST_PASS vectors=10725 accepted=10829 completed=10789 canceled=40 cancel_tests=56 ignored_starts=167186 back_to_back=2689 changed_input_cycles=501421 start_during_cancel=25
+MUTANTS: 12 RTL copies in /mnt/c/projects/fpga-game-console/build/rs/after/units/build/muldiv_mutants
+DETECTED div_by_zero_quotient_negated: Fatal: Result mismatch: expected ffffffffffffffff actual 0000000000000001
+DETECTED divuw_result_zero_extended: Fatal: Result mismatch: expected ffffffffffffffff actual 00000000ffffffff
+DETECTED done_pulse_repeated: Fatal: done without an outstanding accepted operation (canceled op completed?)
+DETECTED kill_ignored_by_multiplier: Fatal: start accepted during  kill
+DETECTED mulh_no_signed_correction: Fatal: Result mismatch: expected d555555555555555 actual 5555555555555554
+DETECTED mulhsu_rs2_treated_signed: Fatal: Result mismatch: expected 8000000000000000 actual 0000000000000000
+DETECTED mulw_low_half_not_sign_extended: Fatal: Result mismatch: expected ffffffffacfc20c0 actual 00000000acfc20c0
+DETECTED off_by_one_latency: Fatal: Operation watchdog: done missing
+DETECTED remainder_takes_divisor_sign: Fatal: Result mismatch: expected 000000000000000f actual fffffffffffffff1
+DETECTED reset_keeps_divider_busy: Fatal: Unknown busy/done
+DETECTED unit_accepts_start_while_busy: Fatal: done and busy asserted together
+DETECTED w_operands_not_extended: Fatal: Result mismatch: expected 0000000000001856 actual ffffffffffff1406
+MULDIV_MUTANTS_PASS: unit bench detected 12 injected RTL defects
+FIR_TB_PASS taps=16 lanes=1 steps=16 cases=13 matlab_outputs=1872 checks=12525 max_wait=15
+FIR_TB_PASS taps=16 lanes=2 steps=8 cases=13 matlab_outputs=1872 checks=12525 max_wait=7
+FIR_TB_PASS taps=16 lanes=4 steps=4 cases=13 matlab_outputs=1872 checks=12525 max_wait=3
+FIR_TB_PASS taps=16 lanes=8 steps=2 cases=13 matlab_outputs=1872 checks=12525 max_wait=1
+FIR_TB_PASS taps=16 lanes=16 steps=1 cases=13 matlab_outputs=1872 checks=12523 max_wait=0
+FIR_UNIT_PASS: lanes 1,2,4,8,16 match MATLAB
+FIR_ADC_TB_PASS test=0 samples=1024 bits=12 max_quant_err_lsb=0.500 max_sh_err_v=0 max_sample_to_output_ns=149.5 checks=3092
+FIR_ADC_TB_PASS test=1 samples=1024 bits=12 max_quant_err_lsb=0.000 max_sh_err_v=0 max_sample_to_output_ns=149.5 checks=3090
+DETECTED no_rounding: Error: FIR_TB 1930000: case 0 output 2: got -25409, MATLAB -25408
+DETECTED ties_round_down: Error: FIR_TB 220330000: case 9 output 0: got 0, MATLAB 1
+DETECTED no_positive_saturation: Error: FIR_TB 2630000: case 0 output 7: got -17111, MATLAB 32767
+DETECTED no_negative_saturation: Error: FIR_TB 2490000: case 0 output 6: got 18174, MATLAB -32768
+DETECTED accumulator_32_bits: Error: FIR_TB 2910000: case 0 output 9: got -32768, MATLAB 32767
+DETECTED unsigned_product: Error: FIR_TB 1790000: case 0 output 1: got 32767, MATLAB -26367
+DETECTED lanes_misaligned: Error: FIR_TB 1650000: case 0 output 0: got 5940, MATLAB 25046
+DETECTED delay_line_not_shifted: Error: FIR_TB 1790000: case 0 output 1: got -1320, MATLAB -26367
+DETECTED oldest_tap_dropped: Error: FIR_TB 3750000: case 0 output 15: got -31811, MATLAB -19880
+DETECTED one_step_short: Error: FIR_TB 3070000: case 0 output 12: got 2653, MATLAB 9494
+DETECTED accumulator_not_cleared: Error: FIR_TB 1790000: case 0 output 1: got -1321, MATLAB -26367
+DETECTED no_hold_while_busy: Error: FIR_TB 1590000: case 0 output 0: got 0, MATLAB 25046
+DETECTED coeff_write_not_held: Error: FIR_TB 281370000: COEFF write while busy: error=0 waits=0
+DETECTED status_held: Error: FIR_TB 281290000: STATUS read was held: error=0 waits=3
+DETECTED clear_keeps_delay_line: Error: FIR_TB 20970000: case 1 output 0: got 32767, MATLAB -2277
+DETECTED byte_lanes_ignored: Error: FIR_TB 282010000: write 0000000010020020: error=0, expected 1
+DETECTED error_write_applied: Error: FIR_TB 282490000: SAMPLES after error responses = 0000000000000006, expected 0000000000000005
+DETECTED cycles_not_counted: Error: FIR_TB 19510000: case 0 CYCLES = 0000000000000000, expected 0000000000000200
+FIR_MUTANTS_PASS: the bench detected 18 of 18 injected defects
+Pass Through NonSizing Optimizer
+JTAG_UART_TEST_PASS checks=70238
+Pass Through NonSizing Optimizer
+DETECTED no_credit: PC received 261 of 1000 bytes
+Pass Through NonSizing Optimizer
+DETECTED ignore_rvalid: RX after reset
+Pass Through NonSizing Optimizer
+DETECTED rx_starved: reception blocked by a stalled transmitter
+Pass Through NonSizing Optimizer
+DETECTED rx_overflow: received byte
+Pass Through NonSizing Optimizer
+DETECTED pop_without_read: received byte
+Pass Through NonSizing Optimizer
+DETECTED write_when_full: byte at the PC
+JTAG_UART_PASS: bench passes, 6 of 6 mutants detected
+Pass Through NonSizing Optimizer
+SOC_TEST_PASS: synchronous RAM and synthesis harness execute 5+7=12
+Pass Through NonSizing Optimizer
+FAULT_TEST_PASS: misaligned PC and fetch bus error halt without retirement
+Pass Through NonSizing Optimizer
+SOC_ARRAY_TEST_PASS: assembly -8..7 sum=-8, LWU/LD, 17 stores 18 loads 176 retired
+Pass Through NonSizing Optimizer
+SOC_MULDIV_TEST_PASS: GCC RV64IM firmware, 15 checked results, 45 M retired, 158 retired
+Pass Through NonSizing Optimizer
+SOC_FIR_TEST_PASS: pipeline=0 checksum=000000000fc6e755 cycles=154346 retired=18009 m=2056 loads=3988 stores=165
+Pass Through NonSizing Optimizer
+PIPE_FAULT_TEST_PASS: misaligned reset PC and fetch bus error halt without retirement
+Pass Through NonSizing Optimizer
+SOC_TEST_PASS: synchronous RAM and synthesis harness execute 5+7=12
+Pass Through NonSizing Optimizer
+SOC_ARRAY_TEST_PASS: assembly -8..7 sum=-8, LWU/LD, 17 stores 18 loads 176 retired
+Pass Through NonSizing Optimizer
+SOC_MULDIV_TEST_PASS: GCC RV64IM firmware, 15 checked results, 45 M retired, 158 retired
+Pass Through NonSizing Optimizer
+SOC_FIR_TEST_PASS: pipeline=1 checksum=000000000fc6e755 cycles=103387 retired=18009 m=2056 loads=3988 stores=165
+Pass Through NonSizing Optimizer
+SOC_FIR_HW_TEST_PASS: lanes=4 checksum=000000000fc6e755 sw_cycles=93495 hw_cycles=2229 speedup=41.9 filter_busy_cycles=512 matlab_matched=128 total_cycles=117162 retired=20954
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=0 pipeline=1 value=c6e755 cycles=103387 retired=18009 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=0 pipeline=0 value=c6e755 cycles=154346 retired=18009 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=1 pipeline=1 value=000006 cycles=65646 retired=8115 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=2 pipeline=1 value=c9e2a8 cycles=405410 retired=0 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=3 pipeline=1 value=08e84a cycles=544973 retired=152195 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=4 pipeline=1 value=465e18 cycles=164808 retired=49657 (twice, KEY0 rerun)
+Pass Through NonSizing Optimizer
+BOARD_TB_PASS: demo=5 pipeline=1 value=f682fe cycles=933139 retired=259277 (twice, KEY0 rerun)
+GROUP_PASS: units

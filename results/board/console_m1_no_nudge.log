@@ -1,0 +1,17 @@
+console_board_test: DE10-Lite (10M50DAF484C7G), milestone 1
+date: 2026-12-21T20:12:15-07:00
+commit: 14043563e8b01cd4a5b1d07e703eeff0ef72de7e (+ uncommitted changes)
+riscv-soc commit: e664845626f48e761dcbe99f1471e37b38dba77f
+image: build/console_s4/output_files/console_s4.sof sha256 eb4dcac010222cac99dd8641f84024086076d6266d1edc8514d31f215c6bd68b
+programmed: yes
+connected: protocol 1, 160x120, SDRAM check passed, whole screen after 1304 ms
+screen CRC: 20 of 20 checks equal between FPGA framebuffer and PC picture
+keys: each of 7 pressed and released, then all together; every state came back in a drawn frame
+key to picture received, 200 samples: median 245.9 ms, 95th percentile 257.8 ms, max 267.0 ms
+20 s of the moving picture: 29.95 frames/s, 599 frames drawn, 599 received, 1.52 KB/s
+kernel cycles (hex): draw 0000c76e present 00008d7f whole 009da490 bad packets 0000 link losses 0000
+packets damaged or lost: 0 in either direction
+reconnect: 20 of 20, last one 1109 ms to a whole screen
+PC absent for 8 s: the kernel dropped the link (1 in total) and recovered in 1104 ms
+window: opened, 7 key events shown by the FPGA, screenshot saved
+CONSOLE_BOARD_PASS

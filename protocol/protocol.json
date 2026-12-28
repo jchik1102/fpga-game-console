@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "screen": {"width": 160, "height": 120, "tile": 8},
+  "max_payload": 240,
+  "board_to_pc": {"HELLO": 1, "TILES": 2, "FRAME_END": 3, "LOG": 4, "SCREEN_CRC": 5, "LOAD_REQUEST": 6, "ACK": 7, "NAK": 8},
+  "pc_to_board": {"HELLO": 1, "KEYS": 17, "REFRESH": 18, "CHECK": 19, "GAME_LIST": 20, "LOAD_BEGIN": 21, "LOAD_DATA": 22},
+  "states": {"MENU": 0, "LOADING": 1, "GAME": 2},
+  "game": {"ABI": 3, "MAGIC": 827146567, "BASE": 2416967680, "MAX_BYTES": 1048576, "HEADER": 48, "NAME": 16, "CHUNK": 224, "WINDOW": 8, "MAX_LISTED": 14},
+  "load_errors": {"FORMAT": 1, "VERSION": 2, "BOUNDS": 3, "CRC": 4},
+  "tile_encodings": {"SOLID": 0, "TWO": 1, "RAW": 2},
+  "keys": {"UP": 1, "DOWN": 2, "LEFT": 4, "RIGHT": 8, "ENTER": 16, "SPACE": 32, "ESC": 64},
+  "palette": {
+    "BLACK": "000000", "NAVY": "1d2b53", "PLUM": "7e2553", "GREEN": "008751",
+    "BROWN": "ab5236", "GREY": "5f574f", "SILVER": "c2c3c7", "WHITE": "fff1e8",
+    "RED": "ff004d", "ORANGE": "ffa300", "YELLOW": "ffec27", "LIME": "00e436",
+    "BLUE": "29adff", "LILAC": "83769c", "PINK": "ff77a8", "PEACH": "ffccaa"
+  }
+}

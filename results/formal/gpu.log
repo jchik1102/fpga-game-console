@@ -1,0 +1,18 @@
+[build/formal/gpu_port_cover] summary: engine_0 (smtbmc) returned pass
+[build/formal/gpu_port_cover] summary: cover trace: build/formal/gpu_port_cover/engine_0/trace0.vcd
+[build/formal/gpu_port_cover] summary: cover trace: build/formal/gpu_port_cover/engine_0/trace1.vcd
+[build/formal/gpu_port_cover] summary: cover trace: build/formal/gpu_port_cover/engine_0/trace2.vcd
+[build/formal/gpu_port_cover] summary: cover trace: build/formal/gpu_port_cover/engine_0/trace3.vcd
+[build/formal/gpu_port_cover] summary: cover trace: build/formal/gpu_port_cover/engine_0/trace4.vcd
+[build/formal/gpu_port_cover] DONE (PASS, rc=0)
+[build/formal/gpu_port_prove] summary: engine_0 (smtbmc) returned pass for basecase
+[build/formal/gpu_port_prove] summary: engine_0 (smtbmc) returned pass for induction
+[build/formal/gpu_port_prove] summary: engine_0 did not produce any traces
+[build/formal/gpu_port_prove] summary: successful proof by k-induction.
+[build/formal/gpu_port_prove] DONE (PASS, rc=0)
+[build/formal/gpu_raster] summary: engine_0 (smtbmc) returned pass for basecase
+[build/formal/gpu_raster] summary: engine_0 (smtbmc) returned pass for induction
+[build/formal/gpu_raster] summary: engine_0 did not produce any traces
+[build/formal/gpu_raster] summary: successful proof by k-induction.
+[build/formal/gpu_raster] DONE (PASS, rc=0)
+GPU_FORMAL_PASS

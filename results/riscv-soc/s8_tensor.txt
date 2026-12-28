@@ -1,0 +1,6 @@
+riscv-soc ba69f4db310bbdfc19578a4a32803a64243da7f9 (improve/tensor-port), S8 board image rebuilt and compared with riscv-soc's results/quartus
+== fit.summary, lines that differ:
+< Fitter Status : Successful - Sun Nov 15 01:44:51 2026
+> Fitter Status : Successful - Tue Dec 22 00:58:12 2026
+== sta.summary, lines that differ:
+none

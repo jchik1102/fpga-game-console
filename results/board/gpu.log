@@ -1,0 +1,16 @@
+gpu_board_test: DE10-Lite (10M50DAF484C7G), CPU and GPU at 50 MHz, KB = 1000 bytes
+date: 2026-12-27T01:56:33-07:00
+commit: f8b27c43064f7fd14adadc2a63fb7ac9035a5d0c
+image without the GPU
+  200 views, 13.6 triangles each, software: 85.68 ms on average, 110.03 ms at most; checksum of all pictures e7b91eab
+  walk of 300 pictures: 11.9 pictures/s on the console's 30 Hz clock, 81.14 ms to draw on average, 107.43 ms at most, 975 bytes each, 11.5 KB/s
+  kernel, slowest since it started: 111.78 ms for a game update (a benchmark view is drawn twice with a GPU), 8.10 ms to pack and send a picture; last whole screen 5.22 ms to pack and send
+  packets damaged or lost: 0 in either direction
+image with the GPU
+  200 views, 13.6 triangles each, software: 88.35 ms on average, 113.61 ms at most; checksum of all pictures e7b91eab
+  the same views, GPU: 0.90 ms on average, 1.25 ms at most; 200 of 200 pictures equal
+  walk of 300 pictures: 30.1 pictures/s on the console's 30 Hz clock, 1.12 ms to draw on average, 4.26 ms at most, 974 bytes each, 29.3 KB/s
+  kernel, slowest since it started: 117.12 ms for a game update (a benchmark view is drawn twice with a GPU), 6.08 ms to pack and send a picture; last whole screen 0.93 ms to pack and send
+  packets damaged or lost: 0 in either direction
+drawing the same 200 views: GPU 94.8 times as fast as the software on the image without the GPU
+GPU_BOARD_PASS

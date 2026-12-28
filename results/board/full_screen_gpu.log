@@ -1,0 +1,5 @@
+full_screen_test: 2026-12-27T02:33:26-07:00, 10 s each, KB = 1000 bytes
+TEST CARD: 14.9 whole screens/s asked one at a time, 36.4 KB/s, 2441 bytes each; the kernel took 5.5 ms to encode and send the last one
+TETRIS: 15.0 whole screens/s asked one at a time, 36.5 KB/s, 2434 bytes each; the kernel took 1.6 ms to encode and send the last one
+MINESWEEPER: 13.7 whole screens/s asked one at a time, 38.3 KB/s, 2797 bytes each; the kernel took 3.8 ms to encode and send the last one
+FULL_SCREEN_DONE

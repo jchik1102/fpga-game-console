@@ -1,0 +1,49 @@
+tensor_port and ta_core, 4x4, 16384 weights, 2048 activations, 256 channels; 187639 bus accesses
+good: pass
+  TENSOR_TEST_PASS checks=187639 errors=0 held=92878 waited=599819 cycles=1022
+half_ignored: detected
+  TENSOR_FAIL kind 0 addr 000000001010000c mask f0: got 0 0000000000000005, expected 0 0000000500000000
+  TENSOR_FAIL kind 0 addr 0000000010100104 mask f0: got 0 0000000012345678, expected 0 1234567800000000
+  TENSOR_FAIL kind 0 addr 0000000010110004 mask f0: got 0 000000000000004c, expected 0 0000004c00000000
+  TENSOR_TEST_FAIL checks=19269 errors=21 held=7777 waited=61485 cycles=85
+write_half: detected
+  TENSOR_FAIL kind 0 addr 000000001010000c mask f0: got 0 121e4f1400000000, expected 0 0000000500000000
+  TENSOR_FAIL kind 0 addr 0000000010100104 mask f0: got 0 1101a92300000000, expected 0 1234567800000000
+  TENSOR_FAIL kind 0 addr 0000000010110004 mask f0: got 0 fffffff300000000, expected 0 0000004c00000000
+  TENSOR_TEST_FAIL checks=19269 errors=21 held=7777 waited=61485 cycles=85
+not_held: detected
+  TENSOR_FAIL response not held at 1130000
+  TENSOR_FAIL response not held at 1190000
+  TENSOR_FAIL response not held at 1250000
+  TENSOR_TEST_FAIL checks=39 errors=22 held=15 waited=131 cycles=0
+bad_mask_passed: detected
+  TENSOR_FAIL kind 0 addr 0000000010100100 mask 0f: got 0 0000000000000001, expected 0 000000009abcdef0
+  TENSOR_TEST_FAIL checks=187639 errors=1 held=92878 waited=599819 cycles=1022
+error_lost: detected
+  TENSOR_FAIL kind 0 addr 0000000010112000 mask 0f: got 0 0000000000000000, expected 1 0000000000000000
+  TENSOR_FAIL kind 1 addr 0000000010112000 mask 0f: got 0 0000000000000000, expected 1 0000000000000000
+  TENSOR_FAIL kind 0 addr 0000000010130000 mask 0f: got 0 0000000000000000, expected 1 0000000000000000
+  TENSOR_TEST_FAIL checks=187639 errors=9 held=92878 waited=599819 cycles=1022
+weights_wrap: detected
+  TENSOR_FAIL kind 0 addr 0000000010130000 mask 0f: got 0 0000000000000018, expected 1 0000000000000000
+  TENSOR_FAIL kind 0 addr 0000000010100004 mask f0: got 0 0000000000000000, expected 0 0000000400000000
+  TENSOR_FAIL kind 0 addr 0000000010100010 mask 0f: got 0 0000000000000000, expected 0 0000000000000001
+  TENSOR_TEST_FAIL checks=187639 errors=5 held=92878 waited=599819 cycles=1022
+accumulators_unchecked: detected
+  TENSOR_FAIL kind 2 addr 0000000010100004 mask f0: got 0 0000000200000000, expected 0 0000000400000000
+  TENSOR_FAIL kind 0 addr 0000000010100010 mask 0f: got 0 0000000000000000, expected 0 0000000000000003
+  TENSOR_FAIL kind 2 addr 0000000010100004 mask f0: got 0 0000000200000000, expected 0 0000000400000000
+  TENSOR_TEST_FAIL checks=187639 errors=4 held=93657 waited=599720 cycles=1031
+weight_end: detected
+  TENSOR_FAIL kind 2 addr 0000000010100004 mask f0: got 0 0000000200000000, expected 0 0000000400000000
+  TENSOR_FAIL kind 0 addr 0000000010100010 mask 0f: got 0 0000000000000000, expected 0 0000000000000003
+  TENSOR_TEST_FAIL checks=187639 errors=2 held=93881 waited=599856 cycles=1034
+activation_end: detected
+  TENSOR_FAIL kind 2 addr 0000000010100004 mask f0: got 0 0000000200000000, expected 0 0000000400000000
+  TENSOR_FAIL kind 0 addr 0000000010100010 mask 0f: got 0 0000000000000000, expected 0 0000000000000003
+  TENSOR_TEST_FAIL checks=187639 errors=2 held=93024 waited=599767 cycles=1024
+channel_end: detected
+  TENSOR_FAIL kind 2 addr 0000000010100004 mask f0: got 0 0000000200000000, expected 0 0000000400000000
+  TENSOR_FAIL kind 0 addr 0000000010100010 mask 0f: got 0 0000000000000000, expected 0 0000000000000003
+  TENSOR_TEST_FAIL checks=187639 errors=2 held=92908 waited=599810 cycles=1022
+TENSOR_SIM_PASS (10 broken copies)

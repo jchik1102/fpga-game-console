@@ -1,0 +1,16 @@
+link_test: DE10-Lite (10M50DAF484C7G), JTAG UART over the USB-Blaster, jtag_atlantic.dll
+date: 2026-12-21T19:44:19-07:00
+commit: 5885c277a0446b3949ebf57623acc0d1ac9df89e
+image: build/link_test_f11/output_files/link_test_f11.sof
+image_sha256: 1a4272d432211b56bb45f6ef21fd024315dffeedc7b8cc013bdfc18d1b32f27f
+programmed: yes
+stale bytes discarded: 0
+engine version 1, FIFO to PC 2048 bytes, FIFO from PC 2048 bytes
+probe 65536 bytes: board to PC 199.3 KB/s, 0 errors; PC to board 145.2 KB/s, 0 errors
+board to PC: 1048576 bytes in 4.402 s, 238.2 KB/s, 0 errors, 256 of 256 byte values seen
+PC to board: 1048576 bytes in 4.485 s, 233.8 KB/s, 0 errors (first to last byte on the board's clock: 4.468 s)
+echo: 65536 bytes, at most 2048 outstanding, 0 errors
+round trip, 13 bytes out and 8 back, 200 samples: median 16.68 ms, 95th percentile 25.86 ms, max 70.54 ms
+  same, calling the library's flush() after each write: median 108.37 ms, 95th percentile 110.62 ms, max 112.13 ms
+decision: GO: all games
+LINK_TEST_DONE

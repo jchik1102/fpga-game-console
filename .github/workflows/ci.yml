@@ -1,0 +1,61 @@
+# Runs the PC tests, generated-file checks, lint, GPU comparison and formal proofs on GitHub.
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: fpga-game-console
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: fpga-game-console}
+      - uses: actions/checkout@v4
+        with: {repository: jchik1102/riscv-soc, path: riscv-soc}
+      - uses: actions/checkout@v4
+        with: {repository: jchik1102/tensor-accelerator, path: tensor-accelerator}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y gcc-riscv64-unknown-elf
+      - run: python -m pip install numpy==2.5.2 onnx==1.23.2
+      - run: python scripts/gen_protocol.py --check
+      - run: python scripts/gen_tables.py --check
+      - run: python scripts/build_kernel.py
+      - run: python scripts/build_games.py --check
+      - run: python scripts/run_tests.py
+
+  lint:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: fpga-game-console
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: fpga-game-console}
+      - uses: actions/checkout@v4
+        with: {repository: jchik1102/riscv-soc, path: riscv-soc}
+      - uses: actions/checkout@v4
+        with: {repository: jchik1102/tensor-accelerator, path: tensor-accelerator}
+      - uses: YosysHQ/setup-oss-cad-suite@v3
+        with: {version: '2026-10-14'}
+      - run: bash scripts/lint.sh
+
+  gpu:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: fpga-game-console
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: fpga-game-console}
+      - uses: actions/checkout@v4
+        with: {repository: jchik1102/riscv-soc, path: riscv-soc}
+      - uses: YosysHQ/setup-oss-cad-suite@v3
+        with: {version: '2026-10-14'}
+      - run: bash scripts/build_gpu_sim.sh
+      - run: cd build/gpu && for seed in 1 2 3 4; do ./gpu_sim $seed 100 || exit 1; done
+      - run: bash scripts/run_gpu_formal.sh

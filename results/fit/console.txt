@@ -1,0 +1,43 @@
+Quartus fits, MAX 10 10M50DAF484C7G, 50 MHz. Slack is the worst of all corners.
+
+console, fitter seed 4
+  logic elements 22,781 / 49,760 ( 46 % )
+  M9K blocks     95 / 182 ( 52 % )
+  50 MHz setup slack +0.531 ns
+  50 MHz hold slack +0.151 ns
+  50 MHz recovery slack +13.631 ns
+  50 MHz removal slack +0.921 ns
+  SDRAM pins setup slack +12.425 ns
+  SDRAM pins hold slack +2.575 ns
+  JTAG setup slack +18.076 ns
+  JTAG hold slack +0.148 ns
+  JTAG recovery slack +48.315 ns
+  JTAG removal slack +0.465 ns
+
+console with the 4x4 tensor accelerator, fitter seed 4
+  logic elements 30,616 / 49,760 ( 62 % )
+  M9K blocks     128 / 182 ( 70 % )
+  50 MHz setup slack +0.833 ns
+  50 MHz hold slack +0.054 ns
+  50 MHz recovery slack +12.867 ns
+  50 MHz removal slack +1.624 ns
+  SDRAM pins setup slack +12.425 ns
+  SDRAM pins hold slack +2.575 ns
+  JTAG setup slack +16.890 ns
+  JTAG hold slack +0.148 ns
+  JTAG recovery slack +48.316 ns
+  JTAG removal slack +0.396 ns
+
+console with the GPU, fitter seed 1
+  logic elements 28,993 / 49,760 ( 58 % )
+  M9K blocks     173 / 182 ( 95 % )
+  50 MHz setup slack +0.358 ns
+  50 MHz hold slack +0.149 ns
+  50 MHz recovery slack +12.102 ns
+  50 MHz removal slack +2.101 ns
+  SDRAM pins setup slack +12.425 ns
+  SDRAM pins hold slack +2.575 ns
+  JTAG setup slack +18.582 ns
+  JTAG hold slack +0.148 ns
+  JTAG recovery slack +48.438 ns
+  JTAG removal slack +0.415 ns

@@ -1,0 +1,11 @@
+riscv-soc regression, every step of make test in 7 parallel groups
+revision: e664845626f48e761dcbe99f1471e37b38dba77f (improve/jtag-uart)
+started: 2026-12-21T20:17:27
+units: pass, 73 marker lines, 19 min
+cores: pass, 559 marker lines, 33 min
+soc: pass, 96 marker lines, 14 min
+pipe: pass, 25 marker lines, 18 min
+sdram: pass, 51 marker lines, 15 min
+accel: pass, 60 marker lines, 13 min
+uvm: pass, 347 marker lines, 22 min
+RISCV_SOC_REGRESSION_PASS

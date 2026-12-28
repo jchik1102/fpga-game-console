@@ -1,0 +1,5 @@
+maze_frames: 9749 pictures, three mazes of three levels each, 2 ticks apart
+bytes per picture with packets: mean 1801, median 1831, 95% below 2267, most 3285
+changed tiles: 39 one colour, 72 two colours, 24 raw per picture
+triangles per picture: mean 19, most 86
+pixels drawn per picture: mean 12114, most 19200

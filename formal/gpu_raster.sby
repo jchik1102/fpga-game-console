@@ -1,0 +1,14 @@
+# SymbiYosys tasks for the GPU's pixel pipeline.
+[options]
+mode prove
+depth 3
+[engines]
+smtbmc
+[script]
+plugin -i slang
+read_slang --top gpu_raster_formal gpu_pkg.sv gpu_raster.sv gpu_raster_formal.sv
+prep -top gpu_raster_formal -flatten
+[files]
+build/formal/gpu_pkg.sv
+build/formal/gpu_raster.sv
+formal/gpu_raster_formal.sv

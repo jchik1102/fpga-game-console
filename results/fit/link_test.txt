@@ -1,0 +1,25 @@
+Quartus fits, MAX 10 10M50DAF484C7G, 50 MHz. Slack is the worst of all corners.
+
+FIFO 64 bytes each way
+  logic elements 818 / 49,760 ( 2 % )
+  M9K blocks     2 / 182 ( 1 % )
+  50 MHz setup slack +11.344 ns
+  50 MHz hold slack +0.097 ns
+  50 MHz recovery slack +17.564 ns
+  50 MHz removal slack +0.616 ns
+  JTAG setup slack +19.002 ns
+  JTAG hold slack +0.151 ns
+  JTAG recovery slack +48.265 ns
+  JTAG removal slack +0.415 ns
+
+FIFO 2048 bytes each way
+  logic elements 868 / 49,760 ( 2 % )
+  M9K blocks     4 / 182 ( 2 % )
+  50 MHz setup slack +10.127 ns
+  50 MHz hold slack +0.101 ns
+  50 MHz recovery slack +16.458 ns
+  50 MHz removal slack +0.586 ns
+  JTAG setup slack +18.862 ns
+  JTAG hold slack +0.151 ns
+  JTAG recovery slack +48.045 ns
+  JTAG removal slack +0.562 ns

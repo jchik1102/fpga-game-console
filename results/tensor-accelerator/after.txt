@@ -1,0 +1,44 @@
+START 2026-12-22T00:10:09.6013998-07:00 commit d2e15e86f595ec6a8c32b48e5b60c0665cedf5d8
+=== STEP_PASS pytest 9s
+=== STEP_PASS persistent_console 10s
+=== STEP_PASS vectors 2s
+=== STEP_PASS cmodel 2s
+=== STEP_PASS board_plan 1s
+=== STEP_PASS board_tcl 0s
+=== STEP_PASS sim_n4 145s
+=== STEP_PASS sim_n8 184s
+=== STEP_PASS mutation_pe 62s
+=== STEP_PASS mutation_round 60s
+=== STEP_PASS mutation_bank_n8 56s
+=== STEP_PASS replay_n4 25s
+=== STEP_PASS hex_n8 10s
+=== STEP_PASS hex_n4_defect 9s
+END 2026-12-22T00:19:42.8646681-07:00 FAILED_STEPS=[]
+REGRESSION_PASS
+
+RTL mutation campaign on the branch:
+descriptor_overlap_allowed     ta_core.sv     -      D      D      DETECTED
+error_code_wrong               ta_core.sv     -      D      D      DETECTED
+MUTANTS 20 of 20 detected
+
+Formal proofs and formal mutants on the branch:
+ta_pe_prove                              PASS       12s
+ta_pe_cover                              PASS        0s
+ta_requant_prove                         PASS        2s
+ta_requant_cover                         PASS        1s
+ta_core_prove                            PASS        2s
+ta_core_cover                            PASS       16s
+FORMAL 6 of 6 tasks PASS
+pe_unsigned_product        ta_pe       DETECTED  prove=FAIL     bmc=-
+round_ties_up              ta_requant  DETECTED  prove=FAIL     bmc=-
+pe_sum_not_cleared         ta_pe       DETECTED  prove=FAIL     bmc=-
+requant_no_low_saturation  ta_requant  DETECTED  prove=FAIL     bmc=-
+requant_high_clamp_126     ta_requant  DETECTED  prove=FAIL     bmc=-
+requant_relu_ignored       ta_requant  DETECTED  prove=FAIL     bmc=-
+busy_write_allowed         ta_core     DETECTED  prove=UNKNOWN  bmc=FAIL
+unaligned_no_error         ta_core     DETECTED  prove=UNKNOWN  bmc=FAIL
+start_ignores_done         ta_core     DETECTED  prove=UNKNOWN  bmc=PASS
+soft_reset_keeps_count     ta_core     DETECTED  prove=FAIL     bmc=FAIL
+host_write_while_busy      ta_core     DETECTED  prove=UNKNOWN  bmc=FAIL
+response_one_cycle_late    ta_core     DETECTED  prove=UNKNOWN  bmc=FAIL
+FORMAL_MUTANTS 12 of 12 detected

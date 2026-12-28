@@ -1,0 +1,20 @@
+jtag_uart_mmio (riscv-soc), constrained-random
+seed 1: JTAG_RANDOM_PASS checks=267316 errors=0 resets=11 coverage=100.0 cycles=126
+seed 2: JTAG_RANDOM_PASS checks=247663 errors=0 resets=21 coverage=100.0 cycles=127
+seed 3: JTAG_RANDOM_PASS checks=258627 errors=0 resets=9 coverage=100.0 cycles=123
+seed 42: JTAG_RANDOM_PASS checks=247342 errors=0 resets=22 coverage=100.0 cycles=124
+seed 20261221: JTAG_RANDOM_PASS checks=280412 errors=0 resets=8 coverage=100.0 cycles=125
+bug no_credit: caught, RULE_BROKEN write_has_credit at 270000
+bug credit_not_spent: caught, RULE_BROKEN credit_is_real at 14030000
+bug credit_one_too_many: caught, RULE_BROKEN credit_is_real at 410000
+bug empty_read_kept: caught, MISMATCH received byte at 166000
+bug transmit_first: caught, RULE_BROKEN receives at 730000
+bug receive_overflow: caught, RULE_BROKEN room_before_read at 18870000
+bug write_when_full: caught, RULE_BROKEN tx_bounded at 570000
+bug byte_lane_ignored: caught, MISMATCH byte at the PC at 300000
+bug pop_early: caught, RULE_BROKEN request_held at 410000
+bug flag_stuck: caught, MISMATCH STATUS at 886000
+bug irq_when_busy: caught, MISMATCH interrupt at 243000
+bug credit_kept_in_reset: caught, RULE_BROKEN credit_is_real at 70000
+bug rx_kept_in_reset: caught, RULE_BROKEN rx_bounded at 70000
+JTAG_RANDOM_SIM_PASS: 5 seeds, 13 of 13 injected bugs caught

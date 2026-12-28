@@ -1,0 +1,27 @@
+console_board_test: DE10-Lite (10M50DAF484C7G), milestone 2
+date: 2026-12-27T02:24:10-07:00
+commit: 744c1af9e9062570e64f30ecea13ee2ad970ad60
+riscv-soc commit: ba69f4db310bbdfc19578a4a32803a64243da7f9
+image: build/console_s4/output_files/console_s4.sof sha256 d0049540b21b55d9babd22d8ea3e49b6f5f022904bb2ed1f57b137d5a02c20a8
+programmed: yes
+connected: protocol 2, 160x120, SDRAM check passed, whole screen after 1102 ms
+screen CRC: 20 of 20 checks equal between FPGA framebuffer and PC picture
+keys: each of the 6 a game can see pressed and released, then all together; every state came back in a drawn frame
+key to picture received, 200 samples: median 44.4 ms, 95th percentile 72.4 ms, max 190.6 ms
+20 s of the moving picture: 30.00 frames/s, 600 frames drawn, 600 received, 1.50 KB/s
+kernel cycles (hex): draw 0000d8dd present 000092a2 whole 0003f9fd bad packets 0000 link losses 0000
+packets damaged or lost: 0 in either direction
+load SNAKE: 20 of 20, 2960 bytes, request to running median 101 ms, max 119 ms
+load TEST CARD: 20 of 20, 1216 bytes, request to running median 73 ms, max 91 ms
+load LONG SNAKE (padded to 100000 bytes): 3 of 3, median 1.94 s, 52 KB/s
+Snake: played from the received picture for 60 s, 413 steps seen, 35 apples eaten, 17 of 17 screen CRCs equal
+CRASH TEST: 5 of 5 back in the menu, last after 0.10 s: GAME trap, cause 07 pc 90100068 addr 0000000000000008
+HANG TEST: 5 of 5 back in the menu, last after 2.12 s: GAME hung, pc 90100060
+Esc while a game hangs: 5 of 5 back in the menu before the watchdog
+damaged game file: refused by the board's CRC check
+PC program restarted during a load: 5 of 5 loaded from the start and ran
+reconnect: 20 of 20, last one 1110 ms to a whole screen
+PC absent for 8 s: the kernel dropped the link (1 in total) and a new session connected in 1096 ms
+PC stalled for 8 s with the session kept: 30 more frames within 1069 ms, screen CRC equal
+window: Snake picked, played and left again with key events; screenshots menu.png and snake.png
+CONSOLE_BOARD_PASS

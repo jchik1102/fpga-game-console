@@ -1,0 +1,6 @@
+// Reviewed Verilator lint waivers.
+`verilator_config
+lint_off -rule WIDTHEXPAND -file "*rtl/console_top.sv" -match "*load_index*"
+lint_off -rule PROCASSINIT -file "*rtl/console_top.sv" -match "*'lock_sync'*"
+lint_off -rule PROCASSINIT -file "*rtl/console_top.sv" -match "*'por_count'*"
+lint_off -rule PROCASSINIT -file "*rtl/console_top.sv" -match "*'heartbeat'*"

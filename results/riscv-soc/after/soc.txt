@@ -1,0 +1,104 @@
+Pass Through NonSizing Optimizer
+SOC_S4_TEST_PASS cycles=67181 interrupts=10 uart_chars=51
+PASS S4 SoC: 8806 records, 10 interrupts, 2 handled traps, 1236 MMIO accesses, UART text 'S4 start\nticks=0x6 ecalls=0x2 rx=ping sum=0x2c5ec4\n'
+Pass Through NonSizing Optimizer
+SOC_S5_TEST_PASS cycles=2526 interrupts=0
+SOC_S5_TEST_PASS cycles=8508 interrupts=0
+SOC_S5_TEST_PASS cycles=8102 interrupts=0
+SOC_S5_TEST_PASS cycles=1892 interrupts=0
+SOC_S5_TEST_PASS cycles=405452 interrupts=101
+SOC_S5_TEST_PASS cycles=8716 interrupts=0
+SOC_S5_TEST_PASS cycles=443635 interrupts=109
+PASS S5 SoC s5_sdram: 315 records, 36 SDRAM accesses, 80 SDRAM bytes checked, 0 interrupts, 0 resets
+PASS S5 SoC s5_random_5: 846 records, 346 SDRAM accesses, 256 SDRAM bytes checked, 0 interrupts, 0 resets
+PASS S5 SoC s5_random_23: 811 records, 332 SDRAM accesses, 256 SDRAM bytes checked, 0 interrupts, 0 resets
+PASS S5 SoC s5_fetch_fault: 22 records, 2 SDRAM accesses, 8 SDRAM bytes checked, 0 interrupts, 0 resets
+PASS S5 SoC s5_sdram_fw: 174097 records, 15311 SDRAM accesses, 24864 SDRAM bytes checked, 101 interrupts, 0 resets
+PASS S5 SoC s5_random_5_reset: 1034 records, 347 SDRAM accesses, 256 SDRAM bytes checked, 0 interrupts, 1 resets
+PASS S5 SoC s5_sdram_fw_reset: 194451 records, 17374 SDRAM accesses, 24864 SDRAM bytes checked, 109 interrupts, 1 resets
+Pass Through NonSizing Optimizer
+SOC_S6_TEST_PASS cycles=3282 interrupts=0
+SOC_S6_TEST_PASS cycles=2545 interrupts=0
+SOC_S6_TEST_PASS cycles=1923 interrupts=0
+SOC_S6_TEST_PASS cycles=23563 interrupts=0
+SOC_S6_TEST_PASS cycles=21441 interrupts=0
+SOC_S6_TEST_PASS cycles=2327 interrupts=0
+SOC_S6_TEST_PASS cycles=2557 interrupts=0
+SOC_S6_TEST_PASS cycles=8510 interrupts=0
+SOC_S6_TEST_PASS cycles=9124 interrupts=0
+SOC_S6_TEST_PASS cycles=1916 interrupts=0
+SOC_S6_TEST_PASS cycles=378461 interrupts=94
+SOC_S6_TEST_PASS cycles=22435 interrupts=0
+SOC_S6_TEST_PASS cycles=20979 interrupts=0
+SOC_S6_TEST_PASS cycles=25002 interrupts=0
+SOC_S6_TEST_PASS cycles=2365 interrupts=0
+SOC_S6_TEST_PASS cycles=23664 interrupts=0
+SOC_S6_TEST_PASS cycles=29147 interrupts=0
+Pass Through NonSizing Optimizer
+SOC_S6_TEST_PASS cycles=3282 interrupts=0
+SOC_S6_TEST_PASS cycles=21647 interrupts=0
+SOC_S6_TEST_PASS cycles=2327 interrupts=0
+SOC_S6_TEST_PASS cycles=545014 interrupts=167
+SOC_S6_TEST_PASS cycles=510793 interrupts=156
+SOC_S6_TEST_PASS cycles=766653 interrupts=227
+PASS S6 SoC s6_icache: 514 records, D {'fills': 3, 'reads': 0, 'writes': 21}, I {'fills': 17, 'reads': 0, 'writes': 0}, 2 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_dcache: 302 records, D {'fills': 9, 'reads': 0, 'writes': 37}, I {'fills': 0, 'reads': 0, 'writes': 0}, 0 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_fetch_end: 24 records, D {'fills': 0, 'reads': 0, 'writes': 2}, I {'fills': 1, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_7: 3950 records, D {'fills': 236, 'reads': 0, 'writes': 634}, I {'fills': 118, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_19: 3895 records, D {'fills': 209, 'reads': 0, 'writes': 629}, I {'fills': 117, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_control: 244 records, D {'fills': 2, 'reads': 2, 'writes': 6}, I {'fills': 2, 'reads': 5, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s5_sdram_cached: 315 records, D {'fills': 8, 'reads': 0, 'writes': 19}, I {'fills': 0, 'reads': 0, 'writes': 0}, 0 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s5_random_5_cached: 846 records, D {'fills': 84, 'reads': 0, 'writes': 131}, I {'fills': 0, 'reads': 0, 'writes': 0}, 0 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s5_random_23_cached: 811 records, D {'fills': 125, 'reads': 0, 'writes': 126}, I {'fills': 0, 'reads': 0, 'writes': 0}, 0 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s5_fetch_fault_cached: 23 records, D {'fills': 0, 'reads': 0, 'writes': 2}, I {'fills': 1, 'reads': 0, 'writes': 0}, 0 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s5_sdram_fw_cached: 173677 records, D {'fills': 1819, 'reads': 0, 'writes': 7770}, I {'fills': 0, 'reads': 0, 'writes': 0}, 0 FENCE.I, 94 interrupts, 0 resets
+PASS S6 SoC s6_random_7_uncached: 3950 records, D {'fills': 0, 'reads': 330, 'writes': 634}, I {'fills': 0, 'reads': 474, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_7_ionly: 3950 records, D {'fills': 0, 'reads': 330, 'writes': 634}, I {'fills': 118, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_7_donly: 3950 records, D {'fills': 236, 'reads': 0, 'writes': 634}, I {'fills': 0, 'reads': 473, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_control_uncached: 244 records, D {'fills': 1, 'reads': 5, 'writes': 6}, I {'fills': 1, 'reads': 14, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_7_reset: 4040 records, D {'fills': 236, 'reads': 0, 'writes': 635}, I {'fills': 118, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 1 resets
+PASS S6 SoC s6_random_19_fill_reset: 6929 records, D {'fills': 209, 'reads': 0, 'writes': 1094}, I {'fills': 118, 'reads': 0, 'writes': 0}, 2 FENCE.I, 0 interrupts, 1 resets
+PASS S6 SoC s6_icache_4k: 514 records, D {'fills': 3, 'reads': 0, 'writes': 21}, I {'fills': 17, 'reads': 0, 'writes': 0}, 2 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_random_7_4k: 3950 records, D {'fills': 158, 'reads': 0, 'writes': 634}, I {'fills': 118, 'reads': 0, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_control_4k: 244 records, D {'fills': 2, 'reads': 2, 'writes': 6}, I {'fills': 2, 'reads': 5, 'writes': 0}, 1 FENCE.I, 0 interrupts, 0 resets
+PASS S6 SoC s6_bench: 152363 records, D {'fills': 1536, 'reads': 7680, 'writes': 524}, I {'fills': 6, 'reads': 19468, 'writes': 0}, 1 FENCE.I, 167 interrupts, 0 resets
+PASS S6 SoC s6_bench_4k: 151703 records, D {'fills': 128, 'reads': 7680, 'writes': 524}, I {'fills': 6, 'reads': 19460, 'writes': 0}, 1 FENCE.I, 156 interrupts, 0 resets
+PASS S6 SoC s6_bench_fill_reset: 193621 records, D {'fills': 1536, 'reads': 11520, 'writes': 1048}, I {'fills': 7, 'reads': 29207, 'writes': 0}, 2 FENCE.I, 227 interrupts, 1 resets
+PASS same retirements: s5_sdram_cached == S5 SoC s5_sdram (315 records)
+PASS same retirements: s5_random_5_cached == S5 SoC s5_random_5 (846 records)
+PASS same retirements: s5_random_23_cached == S5 SoC s5_random_23 (811 records)
+PASS same retirements: s6_random_7_uncached == s6_random_7 (3950 records)
+PASS same retirements: s6_random_7_ionly == s6_random_7 (3950 records)
+PASS same retirements: s6_random_7_donly == s6_random_7 (3950 records)
+PASS same retirements: s6_icache_4k == s6_icache (514 records)
+PASS same retirements: s6_random_7_4k == s6_random_7 (3950 records)
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=1017 interrupts=0
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=1135 interrupts=0
+SOC_S7_TEST_PASS cycles=2680 interrupts=4
+SOC_S7_TEST_PASS cycles=2790 interrupts=4
+SOC_S7_TEST_PASS cycles=15880 interrupts=0
+SOC_S7_TEST_PASS cycles=164849 interrupts=63
+SOC_S7_TEST_PASS cycles=167245 interrupts=64
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=67147 interrupts=30
+Pass Through NonSizing Optimizer
+SOC_S7_TEST_PASS cycles=67254 interrupts=30
+SOC_S7_TEST_PASS cycles=228344 interrupts=77
+SOC_S7_TEST_PASS cycles=23563 interrupts=0
+SOC_S7_TEST_PASS cycles=545014 interrupts=167
+PASS S7 SoC s7_accel: 638 records, accelerator 92 accesses (8 errors, 52 loads checked), 3 starts, 3 completions, 0 external / 0 interrupts, 0 resets
+PASS S7 SoC s7_accel_seq: 701 records, accelerator 113 accesses (8 errors, 71 loads checked), 3 starts, 3 completions, 0 external / 0 interrupts, 0 resets
+PASS S7 SoC s7_irq: 393 records, accelerator 37 accesses (0 errors, 20 loads checked), 4 starts, 4 completions, 4 external / 4 interrupts, 0 resets
+PASS S7 SoC s7_irq_seq: 459 records, accelerator 59 accesses (0 errors, 42 loads checked), 4 starts, 4 completions, 4 external / 4 interrupts, 0 resets
+PASS S7 SoC s7_matmul_sw: 3431 records, accelerator 0 accesses (0 errors, 0 loads checked), 0 starts, 0 completions, 0 external / 0 interrupts, 0 resets
+PASS S7 SoC s7_bench: 49721 records, accelerator 769 accesses (0 errors, 381 loads checked), 40 starts, 40 completions, 20 external / 63 interrupts, 0 resets
+PASS S7 SoC s7_bench_seq: 50988 records, accelerator 985 accesses (0 errors, 597 loads checked), 40 starts, 40 completions, 20 external / 64 interrupts, 0 resets
+PASS S7 SoC s7_bench_n2: 20100 records, accelerator 339 accesses (0 errors, 127 loads checked), 40 starts, 40 completions, 20 external / 30 interrupts, 0 resets
+PASS S7 SoC s7_bench_n2_seq: 20142 records, accelerator 353 accesses (0 errors, 141 loads checked), 40 starts, 40 completions, 20 external / 30 interrupts, 0 resets
+PASS S7 SoC s7_bench_reset: 68711 records, accelerator 1211 accesses (0 errors, 718 loads checked), 49 starts, 48 completions, 24 external / 77 interrupts, 1 resets
+PASS S7 SoC s6_random_7_on_s7: 3950 records, accelerator 0 accesses (0 errors, 0 loads checked), 0 starts, 0 completions, 0 external / 0 interrupts, 0 resets
+PASS S7 SoC s6_bench_on_s7: 152363 records, accelerator 0 accesses (0 errors, 0 loads checked), 0 starts, 0 completions, 0 external / 167 interrupts, 0 resets
+PASS same retirements: s6_random_7_on_s7 == S6 SoC s6_random_7 (3950 records)
+GROUP_PASS: soc

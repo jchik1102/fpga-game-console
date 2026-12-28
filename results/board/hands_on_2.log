@@ -1,0 +1,7 @@
+23:32:14.335 hands_on_test, 2026-12-21, image console_s4.sof
+23:32:15.679 the board said HELLO
+23:32:15.698 state: menu
+23:32:18.224 state: loading
+23:32:18.303 state: game, SNAKE
+23:33:03.356 state: menu
+23:33:05.347 window closed; key presses: up 12, down 10, left 12, right 9, enter 3, space 0, esc 1

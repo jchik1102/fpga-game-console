@@ -1,0 +1,58 @@
+keys: CONSOLE_TB_DONE sent=1840 received=10931 frames=38 cycles=5903
+  frames compared with the FPGA's RAM: 26, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0003071c present 0003f4d1 whole 000673b8 bad packets 0002 link losses 0000
+hang: CONSOLE_TB_DONE sent=1505 received=11656 frames=41 cycles=6503
+  frames compared with the FPGA's RAM: 23, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 1
+  kernel: cycles (hex): draw 0003071c present 0003f4d1 whole 000673e5 bad packets 0000 link losses 0001
+resume: CONSOLE_TB_DONE sent=1418 received=11879 frames=37 cycles=6202
+  frames compared with the FPGA's RAM: 19, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 1
+  kernel: cycles (hex): draw 0003071c present 0003f4d1 whole 00067c05 bad packets 0000 link losses 0001
+reset: CONSOLE_TB_DONE sent=1412 received=8109 frames=33 cycles=5502
+  frames compared with the FPGA's RAM: 12, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 000133dc present 000066da whole 000421ea bad packets 0000 link losses 0000
+play: CONSOLE_TB_DONE sent=3254 received=7510 frames=68 cycles=8978
+  frames compared with the FPGA's RAM: 16, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0003dd34 present 00062059 whole 0004214d bad packets 0000 link losses 0000
+switch: CONSOLE_TB_DONE sent=4559 received=12559 frames=68 cycles=9881
+  frames compared with the FPGA's RAM: 31, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0003dd34 present 0005b4cd whole 0004214d bad packets 0000 link losses 0000
+trap: CONSOLE_TB_DONE sent=1782 received=12835 frames=61 cycles=9003
+  frames compared with the FPGA's RAM: 26, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: GAME trap, cause 07 pc 90100068 addr 0000000000000008
+  kernel: cycles (hex): draw 0003071c present 00061348 whole 0004214d bad packets 0000 link losses 0000
+stuck: CONSOLE_TB_DONE sent=821 received=11118 frames=76 cycles=10651
+  frames compared with the FPGA's RAM: 20, all equal
+  games run: 2, load requests: 2, refused: 0, packets cut off: 0
+  kernel: GAME hung, pc 90100060
+  kernel: cycles (hex): draw 0003071c present 00048399 whole 0005e45a bad packets 0000 link losses 0000
+badload: CONSOLE_TB_DONE sent=7368 received=10801 frames=42 cycles=7332
+  frames compared with the FPGA's RAM: 15, all equal
+  games run: 1, load requests: 2, refused: 1, packets cut off: 0
+  kernel: cycles (hex): draw 0003dd33 present 00061f22 whole 0004214d bad packets 0001 link losses 0000
+midload: CONSOLE_TB_DONE sent=2569 received=11353 frames=46 cycles=7005
+  frames compared with the FPGA's RAM: 22, all equal
+  games run: 1, load requests: 3, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0003071c present 0004caa9 whole 000466ad bad packets 0000 link losses 0000
+tensor: CONSOLE_TB_DONE sent=23916 received=7764 frames=44 cycles=13674
+  frames compared with the FPGA's RAM: 16, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 00126488 present 001c7385 whole 0003fc75 bad packets 0000 link losses 0000
+  kernel: REPLAY_PASS 0 games, 6 steps, scores []
+mazesoft: CONSOLE_TB_DONE sent=11212 received=5856 frames=218 cycles=24888
+  frames compared with the FPGA's RAM: 10, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: cycles (hex): draw 0002bc27 present 000d6fc4 whole 0003fc74 bad packets 0000 link losses 0000
+bench: CONSOLE_TB_DONE sent=11715 received=14183 frames=175 cycles=49837
+  frames compared with the FPGA's RAM: 13, all equal
+  games run: 1, load requests: 1, refused: 0, packets cut off: 0
+  kernel: BENCH 2 soft 4708482 most 5236495 gpu 0 most 0 equal 0 tri 16 check 1298713439
+  kernel: WALK 5 ticks 196 draw 3784536 most 3865881
+  kernel: cycles (hex): draw 0051570b present 000e116a whole 0003fc74 bad packets 0000 link losses 0000
+CONSOLE_SIM_PASS
